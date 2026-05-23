@@ -1,0 +1,81 @@
+{
+  "anti_6max": {
+    "avg": 6149.91,
+    "med": 5779.5,
+    "std": 9385.878342945143,
+    "p5": -10000,
+    "p10": -10000,
+    "wins": 229,
+    "busts": 35,
+    "n": 300,
+    "table_wins": 127
+  },
+  "anti_5max": {
+    "avg": 3256.26,
+    "med": 2359.5,
+    "std": 9162.913701387057,
+    "p5": -10000,
+    "p10": -10000,
+    "wins": 178,
+    "busts": 42,
+    "n": 300,
+    "table_wins": 105
+  },
+  "anti_4max": {
+    "avg": 3770.2233333333334,
+    "med": 3362.0,
+    "std": 8418.07433364596,
+    "p5": -10000,
+    "p10": -7122,
+    "wins": 196,
+    "busts": 27,
+    "n": 300,
+    "table_wins": 120
+  },
+  "hybrid": {
+    "avg": 13699.346666666666,
+    "med": 16431.0,
+    "std": 16174.717898616414,
+    "p5": -10000,
+    "p10": -10000,
+    "wins": 221,
+    "busts": 74,
+    "n": 300,
+    "table_wins": 183
+  },
+  "ecology": {
+    "avg": 7662.179,
+    "med": 7015.0,
+    "std": 12997.787744495561,
+    "p5": -10000,
+    "p10": -10000,
+    "wins": 711,
+    "busts": 197,
+    "n": 1000
+  },
+  "bust_opp_counts": {
+    "mathematician": 20,
+    "trap_station_v2": 29,
+    "profile_switch_bot": 32,
+    "aggressor": 51,
+    "credible_multiway_pressure_bot": 28,
+    "shark": 30,
+    "template": 23,
+    "overbetbot": 46,
+    "smallbetbot": 31,
+    "stationbot": 31,
+    "smartthreebetbot": 29,
+    "earlycheckraisevaluebot": 35,
+    "fourmax_pressure_bot": 34,
+    "v9bot": 63,
+    "v6bot": 58,
+    "threebetbot": 41,
+    "trapstationbot": 37,
+    "credibleriverpressurebot": 31,
+    "mirrorv9lite": 31,
+    "nitbot": 27,
+    "solid_tag2": 36,
+    "smart_short_stack_jam_bot": 23,
+    "solverishtagbot": 35
+  }
+}

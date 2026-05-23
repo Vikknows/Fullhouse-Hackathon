@@ -1,0 +1,170 @@
+==============================================================================
+ANTI-v12 RED-TEAM EVALUATION
+==============================================================================
+
+========================================================================
+A. anti_v12_6max (300 seeds)
+========================================================================
+    100/300 (eta 351s)
+    200/300 (eta 172s)
+    300/300 (eta 0s)
+
+  A. anti_v12_6max (300 seeds) (300 matches):
+    avg=  +6150  med=  +5780  std=  9386
+    p5= -10000  p10= -10000
+    positive=229/300 (76%)  busts=35/300 (12%)
+    worst 20: [-10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000] ...
+    table_wins: 127/300
+    opponents:
+      profile_switch_bot             avg=  +1677  busts=45/300
+      credible_multiway_pressure_bot avg=    -72  busts=23/300
+      smart_short_stack_jam_bot      avg=  -2964  busts=42/300
+      trap_station_v2                avg=  -7788  busts=178/300
+      solid_tag2                     avg=  +2997  busts=20/300
+
+========================================================================
+B. anti_v12_5max (300 seeds)
+========================================================================
+    100/300 (eta 284s)
+    200/300 (eta 135s)
+    300/300 (eta 0s)
+
+  B. anti_v12_5max (300 seeds) (300 matches):
+    avg=  +3256  med=  +2360  std=  9163
+    p5= -10000  p10= -10000
+    positive=178/300 (59%)  busts=42/300 (14%)
+    worst 20: [-10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000] ...
+    table_wins: 105/300
+    opponents:
+      profile_switch_bot             avg=  -2911  busts=81/300
+      credible_multiway_pressure_bot avg=  -2823  busts=34/300
+      fourmax_pressure_bot           avg=  +2723  busts=29/300
+      solid_tag2                     avg=   -246  busts=27/300
+
+========================================================================
+C. anti_v12_4max (300 seeds)
+========================================================================
+    100/300 (eta 213s)
+    200/300 (eta 109s)
+    300/300 (eta 0s)
+
+  C. anti_v12_4max (300 seeds) (300 matches):
+    avg=  +3770  med=  +3362  std=  8418
+    p5= -10000  p10=  -7122
+    positive=196/300 (65%)  busts=27/300 (9%)
+    worst 20: [-10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000] ...
+    table_wins: 120/300
+    opponents:
+      fourmax_pressure_bot           avg=  +3468  busts=20/300
+      smart_short_stack_jam_bot      avg=  -6394  busts=97/300
+      solid_tag2                     avg=   -844  busts=18/300
+
+========================================================================
+D. hybrid_qualifier (300 seeds)
+========================================================================
+    100/300 (eta 322s)
+    200/300 (eta 160s)
+    300/300 (eta 0s)
+
+  D. hybrid_qualifier (300 seeds) (300 matches):
+    avg= +13699  med= +16431  std= 16175
+    p5= -10000  p10= -10000
+    positive=221/300 (74%)  busts=74/300 (25%)
+    worst 20: [-10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000] ...
+    table_wins: 183/300
+    opponents:
+      solid_tag2                     avg=  +2034  busts=29/300
+      smartthreebetbot               avg=  +1682  busts=48/300
+      overbetbot                     avg=  -1108  busts=226/300
+      shark                          avg=  -6307  busts=82/300
+      stationbot                     avg= -10000  busts=300/300
+
+========================================================================
+E. random_ecology (1000 seeds, mixed sizes, all bots)
+========================================================================
+    100/1000 (eta 1309s)
+    200/1000 (eta 1163s)
+    300/1000 (eta 1020s)
+    400/1000 (eta 858s)
+    500/1000 (eta 712s)
+    600/1000 (eta 569s)
+    700/1000 (eta 425s)
+    800/1000 (eta 282s)
+    900/1000 (eta 140s)
+    1000/1000 (eta 0s)
+
+  Overall ecology (1000 matches):
+    avg=  +7662  med=  +7015  std= 12998
+    p5= -10000  p10= -10000
+    positive=711/1000 (71%)  busts=197/1000 (20%)
+    worst 20: [-10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000] ...
+
+    Size 4 (308 matches):
+    avg=  +8238  med=  +8480  std= 12665
+    p5= -10000  p10= -10000
+    positive=224/308 (73%)  busts=61/308 (20%)
+    worst 20: [-10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000] ...
+
+    Size 5 (339 matches):
+    avg=  +7342  med=  +7069  std= 12213
+    p5= -10000  p10= -10000
+    positive=240/339 (71%)  busts=62/339 (18%)
+    worst 20: [-10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000] ...
+
+    Size 6 (353 matches):
+    avg=  +7467  med=  +6355  std= 13963
+    p5= -10000  p10= -10000
+    positive=247/353 (70%)  busts=74/353 (21%)
+    worst 20: [-10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000, -10000] ...
+
+  Bust-seed opponent frequency (which bots appear when v12 busts):
+    v9bot                             63/197 (32%)
+    v6bot                             58/197 (29%)
+    aggressor                         51/197 (26%)
+    overbetbot                        46/197 (23%)
+    threebetbot                       41/197 (21%)
+    trapstationbot                    37/197 (19%)
+    solid_tag2                        36/197 (18%)
+    earlycheckraisevaluebot           35/197 (18%)
+    solverishtagbot                   35/197 (18%)
+    fourmax_pressure_bot              34/197 (17%)
+    profile_switch_bot                32/197 (16%)
+    smallbetbot                       31/197 (16%)
+    stationbot                        31/197 (16%)
+    credibleriverpressurebot          31/197 (16%)
+    mirrorv9lite                      31/197 (16%)
+    shark                             30/197 (15%)
+    trap_station_v2                   29/197 (15%)
+    smartthreebetbot                  29/197 (15%)
+    credible_multiway_pressure_bot    28/197 (14%)
+    nitbot                            27/197 (14%)
+    template                          23/197 (12%)
+    smart_short_stack_jam_bot         23/197 (12%)
+    mathematician                     20/197 (10%)
+
+==============================================================================
+ANTI-v12 SCORECARD
+==============================================================================
+
+test                             avg        med        p10      busts   table_wins
+A. anti_6max                   +6150      +5780     -10000    35/300   127/300
+B. anti_5max                   +3256      +2360     -10000    42/300   105/300
+C. anti_4max                   +3770      +3362      -7122    27/300   120/300
+D. hybrid_qual                +13699     +16431     -10000    74/300   183/300
+E. random_ecology              +7662      +7015     -10000   197/1000
+
+==============================================================================
+LEAK DETECTION (per ChatGPT thresholds)
+==============================================================================
+  v12 avg drops below +5k in any anti-v12 table:
+    A.6max: avg=+6150  [OK]
+    B.5max: avg=+3256  [ALARM]
+    C.4max: avg=+3770  [ALARM]
+  v12 bust rate > 35% in any anti-v12 table:
+    A.6max: busts=35/300 (12%)  [OK]
+    B.5max: busts=42/300 (14%)  [OK]
+    C.4max: busts=27/300 (9%)  [OK]
+  v12 random ecology 10th percentile:
+    p10=-10000  [ALARM]
+
+Data saved to anti_v12_data.json

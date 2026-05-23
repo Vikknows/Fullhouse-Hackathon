@@ -1,0 +1,176 @@
+==============================================================================
+PHASE 1 — Direct HU isolation
+==============================================================================
+
+======================================================================
+v12 vs fourmax_pressure_bot, 500 seeds × 400 hands
+======================================================================
+    100/500 (eta 271s)
+    200/500 (eta 215s)
+    300/500 (eta 740s)
+    400/500 (eta 533s)
+    500/500 (eta 0s)
+  results:
+    v12bot                            avg=  +6420  med= +10000  wins=421/500  busts=44/500  twins=421/500
+    fourmax_pressure_bot              avg=  -6420  med= -10000  wins=79/500  busts=312/500  twins=79/500
+
+======================================================================
+v12 vs fourmax_pressure_bot, 500 seeds × 200 hands
+======================================================================
+    100/500 (eta 3769s)
+    200/500 (eta 1481s)
+    300/500 (eta 1286s)
+    400/500 (eta 493s)
+    500/500 (eta 0s)
+  results:
+    v12bot                            avg=  +3884  med=  +4934  wins=387/500  busts=24/500  twins=387/500
+    fourmax_pressure_bot              avg=  -3884  med=  -4934  wins=113/500  busts=111/500  twins=113/500
+
+==============================================================================
+PHASE 2 — 4-max controlled with fourmax_pressure_bot
+==============================================================================
+
+======================================================================
+A: v12 + fourmax + solid_tag2 + shark
+======================================================================
+    100/300 (eta 196s)
+    200/300 (eta 552s)
+    300/300 (eta 0s)
+  results:
+    v12bot                            avg=  +3165  med=  +3348  wins=205/300  busts=28/300  twins=122/300
+    fourmax_pressure_bot              avg=  +4479  med=  +4940  wins=221/300  busts=16/300  twins=137/300
+    solid_tag2                        avg=  -1166  med=  -1470  wins=113/300  busts=20/300  twins=32/300
+    shark                             avg=  -6478  med=  -7555  wins=28/300  busts=76/300  twins=9/300
+
+======================================================================
+B: v12 + fourmax + stationbot + shark
+======================================================================
+    100/300 (eta 180s)
+    200/300 (eta 90s)
+    300/300 (eta 0s)
+  results:
+    v12bot                            avg= +15322  med= +15148  wins=290/300  busts=4/300  twins=239/300
+    fourmax_pressure_bot              avg=  +2295  med=  +2010  wins=175/300  busts=34/300  twins=60/300
+    stationbot                        avg= -10000  med= -10000  wins=0/300  busts=300/300  twins=0/300
+    shark                             avg=  -7617  med= -10000  wins=20/300  busts=157/300  twins=1/300
+
+======================================================================
+C: v12 + fourmax + shortstack + solid_tag2
+======================================================================
+    100/300 (eta 1785s)
+    200/300 (eta 495s)
+    300/300 (eta 0s)
+  results:
+    v12bot                            avg=  +3758  med=  +2966  wins=201/300  busts=32/300  twins=121/300
+    fourmax_pressure_bot              avg=  +3350  med=  +3443  wins=200/300  busts=21/300  twins=135/300
+    smart_short_stack_jam_bot         avg=  -6328  med=  -6952  wins=26/300  busts=99/300  twins=10/300
+    solid_tag2                        avg=   -781  med=  -1086  wins=109/300  busts=18/300  twins=34/300
+
+==============================================================================
+PHASE 3 — Replacement tests (swap fourmax for substitutes)
+==============================================================================
+
+======================================================================
+A: v12 + solverishtagbot + solid_tag2 + shark
+======================================================================
+    100/200 (eta 93s)
+    200/200 (eta 0s)
+  results:
+    v12bot                            avg=  +5291  med=  +6222  wins=163/200  busts=14/200  twins=129/200
+    solverishtagbot                   avg=   +484  med=    -51  wins=98/200  busts=14/200  twins=32/200
+    solid_tag2                        avg=   +636  med=   +183  wins=101/200  busts=10/200  twins=36/200
+    shark                             avg=  -6411  med=  -6506  wins=7/200  busts=41/200  twins=3/200
+
+======================================================================
+B: v12 + solverishtagbot + stationbot + shark
+======================================================================
+    100/200 (eta 88s)
+    200/200 (eta 0s)
+  results:
+    v12bot                            avg= +14395  med= +14487  wins=191/200  busts=4/200  twins=155/200
+    solverishtagbot                   avg=  +3268  med=  +3059  wins=135/200  busts=15/200  twins=44/200
+    stationbot                        avg= -10000  med= -10000  wins=0/200  busts=200/200  twins=0/200
+    shark                             avg=  -7663  med=  -8859  wins=7/200  busts=67/200  twins=1/200
+
+======================================================================
+C: v12 + solverishtagbot + shortstack + solid_tag2
+======================================================================
+    100/200 (eta 94s)
+    200/200 (eta 0s)
+  results:
+    v12bot                            avg=  +5192  med=  +5116  wins=152/200  busts=18/200  twins=116/200
+    solverishtagbot                   avg=   -519  med=   -926  wins=77/200  busts=16/200  twins=26/200
+    smart_short_stack_jam_bot         avg=  -6185  med=  -7126  wins=17/200  busts=63/200  twins=9/200
+    solid_tag2                        avg=  +1512  med=  +1874  wins=141/200  busts=12/200  twins=49/200
+
+======================================================================
+A: v12 + smartthreebetbot + solid_tag2 + shark
+======================================================================
+    100/200 (eta 93s)
+    200/200 (eta 0s)
+  results:
+    v12bot                            avg=  +5569  med=  +5563  wins=165/200  busts=7/200  twins=125/200
+    smartthreebetbot                  avg=   -952  med=  -1296  wins=68/200  busts=13/200  twins=21/200
+    solid_tag2                        avg=  +1423  med=   +946  wins=120/200  busts=9/200  twins=50/200
+    shark                             avg=  -6040  med=  -6360  wins=13/200  busts=38/200  twins=4/200
+
+======================================================================
+B: v12 + smartthreebetbot + stationbot + shark
+======================================================================
+    100/200 (eta 84s)
+    200/200 (eta 0s)
+  results:
+    v12bot                            avg= +14652  med= +14529  wins=191/200  busts=5/200  twins=170/200
+    smartthreebetbot                  avg=  +2059  med=  +1736  wins=122/200  busts=9/200  twins=28/200
+    stationbot                        avg= -10000  med= -10000  wins=0/200  busts=200/200  twins=0/200
+    shark                             avg=  -6710  med=  -7600  wins=12/200  busts=46/200  twins=2/200
+
+======================================================================
+C: v12 + smartthreebetbot + shortstack + solid_tag2
+======================================================================
+    100/200 (eta 92s)
+    200/200 (eta 0s)
+  results:
+    v12bot                            avg=  +5679  med=  +5074  wins=158/200  busts=10/200  twins=117/200
+    smartthreebetbot                  avg=  -1788  med=  -2120  wins=61/200  busts=12/200  twins=18/200
+    smart_short_stack_jam_bot         avg=  -5628  med=  -6707  wins=24/200  busts=59/200  twins=13/200
+    solid_tag2                        avg=  +1737  med=  +1918  wins=146/200  busts=13/200  twins=52/200
+
+======================================================================
+C: v12 + shark + shortstack + solid_tag2
+======================================================================
+    100/200 (eta 89s)
+    200/200 (eta 0s)
+  results:
+    v12bot                            avg=  +7245  med=  +6348  wins=179/200  busts=5/200  twins=125/200
+    shark                             avg=  -5626  med=  -5705  wins=10/200  busts=27/200  twins=2/200
+    smart_short_stack_jam_bot         avg=  -4830  med=  -5478  wins=22/200  busts=43/200  twins=12/200
+    solid_tag2                        avg=  +3210  med=  +3565  wins=162/200  busts=9/200  twins=61/200
+
+==============================================================================
+ANALYSIS — Does fourmax_pressure DIRECTLY beat v12, or farm the table?
+==============================================================================
+
+HU 400h: v12 avg=+6420  wins=421/500  (84%)
+HU 200h: v12 avg=+3884  wins=387/500  (77%)
+
+4-max controlled tables (with fourmax_pressure):
+  A: v12 + fourmax + solid_tag2 + shark: v12=+3165  fourmax=+4479
+  B: v12 + fourmax + stationbot + shark: v12=+15322  fourmax=+2295
+  C: v12 + fourmax + shortstack + solid_tag2: v12=+3758  fourmax=+3350
+
+4-max replacement tables (fourmax_pressure swapped):
+  A: v12 + solverishtagbot + solid_tag2 + shark: v12=+5291
+  B: v12 + solverishtagbot + stationbot + shark: v12=+14395
+  C: v12 + solverishtagbot + shortstack + solid_tag2: v12=+5192
+  A: v12 + smartthreebetbot + solid_tag2 + shark: v12=+5569
+  B: v12 + smartthreebetbot + stationbot + shark: v12=+14652
+  C: v12 + smartthreebetbot + shortstack + solid_tag2: v12=+5679
+  C: v12 + shark + shortstack + solid_tag2: v12=+7245
+
+==============================================================================
+DECISION HEURISTIC
+==============================================================================
+  v12 dominates fourmax_pressure HU (+6420, 421/500 wins)
+  → fourmax_pressure is NOT a direct exploit, it FARMS the table
+  → Do NOT build v13G. Keep v12.

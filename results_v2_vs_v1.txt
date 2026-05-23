@@ -1,0 +1,390 @@
+=== v2 vs v1 seed 1 ===
+Starting match local_c089702c with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.14s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            20000 +    10000
+v2bot                                0    -10000
+
+Hands played: 2
+=== v2 vs v1 seed 2 ===
+Starting match local_93bb0aa0 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.23s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 18
+=== v2 vs v1 seed 3 ===
+Starting match local_968b9e52 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.18s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            20000 +    10000
+v2bot                                0    -10000
+
+Hands played: 6
+=== v2 vs v1 seed 4 ===
+Starting match local_fed8747b with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.28s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 25
+=== v2 vs v1 seed 5 ===
+Starting match local_7dfae937 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.24s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 17
+=== v2 vs v1 seed 6 ===
+Starting match local_9fc200de with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.33s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            20000 +    10000
+v2bot                                0    -10000
+
+Hands played: 31
+=== v2 vs v1 seed 7 ===
+Starting match local_d6fffc6a with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.17s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            20000 +    10000
+v2bot                                0    -10000
+
+Hands played: 9
+=== v2 vs v1 seed 8 ===
+Starting match local_c6ea9201 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.27s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            20000 +    10000
+v2bot                                0    -10000
+
+Hands played: 19
+=== v2 vs v1 seed 9 ===
+Starting match local_4daabeb5 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.16s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            20000 +    10000
+v2bot                                0    -10000
+
+Hands played: 7
+=== v2 vs v1 seed 10 ===
+Starting match local_40f2569c with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.15s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            20000 +    10000
+v2bot                                0    -10000
+
+Hands played: 5
+=== v2 vs v1 seed 11 ===
+Starting match local_a7a79989 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.2s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 7
+=== v2 vs v1 seed 12 ===
+Starting match local_7bed5011 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.19s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            20000 +    10000
+v2bot                                0    -10000
+
+Hands played: 11
+=== v2 vs v1 seed 13 ===
+Starting match local_9fc803eb with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.21s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 13
+=== v2 vs v1 seed 14 ===
+Starting match local_048cf9b9 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.5s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 40
+=== v2 vs v1 seed 15 ===
+Starting match local_fb98f26c with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.15s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 3
+=== v2 vs v1 seed 16 ===
+Starting match local_420d01cf with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.17s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 9
+=== v2 vs v1 seed 17 ===
+Starting match local_93f0a574 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.23s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 17
+=== v2 vs v1 seed 18 ===
+Starting match local_c2046def with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.44s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 34
+=== v2 vs v1 seed 19 ===
+Starting match local_8ad38a95 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.14s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 1
+=== v2 vs v1 seed 20 ===
+Starting match local_0545c2d1 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.33s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 22
+=== v2 vs v1 seed 21 ===
+Starting match local_4146229e with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.22s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 19
+=== v2 vs v1 seed 22 ===
+Starting match local_c999d4de with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.18s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 11
+=== v2 vs v1 seed 23 ===
+Starting match local_8797a798 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.63s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 73
+=== v2 vs v1 seed 24 ===
+Starting match local_090d18ae with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.12s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            20000 +    10000
+v2bot                                0    -10000
+
+Hands played: 1
+=== v2 vs v1 seed 25 ===
+Starting match local_6c007b28 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.29s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 21
+=== v2 vs v1 seed 26 ===
+Starting match local_05620f62 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.53s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 45
+=== v2 vs v1 seed 27 ===
+Starting match local_11622ec1 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.16s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            20000 +    10000
+v2bot                                0    -10000
+
+Hands played: 8
+=== v2 vs v1 seed 28 ===
+Starting match local_dea5ce94 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.44s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            20000 +    10000
+v2bot                                0    -10000
+
+Hands played: 28
+=== v2 vs v1 seed 29 ===
+Starting match local_ce42796d with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.12s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            20000 +    10000
+v1bot                                0    -10000
+
+Hands played: 9
+=== v2 vs v1 seed 30 ===
+Starting match local_214ad0d2 with 2 bots, 400 hands
+
+
+==================================================
+Match complete in 0.25s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            20000 +    10000
+v2bot                                0    -10000
+
+Hands played: 6

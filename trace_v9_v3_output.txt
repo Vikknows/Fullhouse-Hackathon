@@ -1,0 +1,143 @@
+Phase 1: finding v9bot bust seeds in hybrid_strong (200 seeds)
+  50/200 (30 busts) eta 272s
+  100/200 (47 busts) eta 172s
+  150/200 (68 busts) eta 89s
+  200/200 (84 busts) eta 0s
+
+Found 84 bust seeds
+
+======================================================================
+v9 hybrid_strong BUST CATEGORY BREAKDOWN (84 classified)
+======================================================================
+  river_stackoff_multiway            28/84 (33%)
+  short_stack_jam                    21/84 (25%)
+  turn_stackoff_multiway             21/84 (25%)
+  flop_stackoff_multiway              7/84 (8%)
+  river_stackoff_hu                   4/84 (5%)
+  river_lost                          1/84 (1%)
+  turn_stackoff_hu                    1/84 (1%)
+  preflop_4bet_pot                    1/84 (1%)
+
+======================================================================
+SAMPLES (first occurrence of each category)
+======================================================================
+
+  [river_stackoff_multiway] seed 2:
+    hand_num: 30
+    prior_stack: 7078
+    delta: -7078
+    pf_raises: 1
+    saw_flop: True
+    saw_turn: True
+    saw_river: True
+    cand_allin_street: river
+    biggest_call_amount: 0
+    biggest_call_street: None
+    multiway: True
+    community_cards: ['Qh', '8s', '8c', 'Kc', 'Qc']
+    cand_actions: [('preflop', 'raise', 400), ('flop', 'raise', 307), ('turn', 'raise', 1021), ('river', 'all_in', 5350)]
+
+  [short_stack_jam] seed 0:
+    hand_num: 215
+    prior_stack: 1909
+    delta: -1909
+    pf_raises: 3
+    saw_flop: True
+    saw_turn: True
+    saw_river: True
+    cand_allin_street: preflop
+    biggest_call_amount: 0
+    biggest_call_street: None
+    multiway: True
+    community_cards: ['5s', 'Qc', '2c', '9c', '9d']
+    cand_actions: [('preflop', 'raise', 400), ('preflop', 'all_in', 1909)]
+
+  [turn_stackoff_multiway] seed 10:
+    hand_num: 10
+    prior_stack: 8771
+    delta: -8771
+    pf_raises: 1
+    saw_flop: True
+    saw_turn: True
+    saw_river: True
+    cand_allin_street: turn
+    biggest_call_amount: 1425
+    biggest_call_street: flop
+    multiway: True
+    community_cards: ['Th', '4d', '5s', '9c', '2s']
+    cand_actions: [('preflop', 'raise', 400), ('flop', 'call', 1425), ('turn', 'all_in', 6946)]
+
+  [flop_stackoff_multiway] seed 23:
+    hand_num: 201
+    prior_stack: 5906
+    delta: -5906
+    pf_raises: 1
+    saw_flop: True
+    saw_turn: True
+    saw_river: True
+    cand_allin_street: flop
+    biggest_call_amount: 0
+    biggest_call_street: None
+    multiway: True
+    community_cards: ['As', '2c', 'Th', '4d', 'Qc']
+    cand_actions: [('preflop', 'raise', 220), ('flop', 'raise', 1050), ('flop', 'raise', 3202), ('flop', 'all_in', 5686)]
+
+  [river_stackoff_hu] seed 61:
+    hand_num: 304
+    prior_stack: 18910
+    delta: -18910
+    pf_raises: 3
+    saw_flop: True
+    saw_turn: True
+    saw_river: True
+    cand_allin_street: river
+    biggest_call_amount: 2330
+    biggest_call_street: flop
+    multiway: False
+    community_cards: ['6s', '3s', 'Kc', 'Ac', 'Tc']
+    cand_actions: [('preflop', 'big_blind', 100), ('preflop', 'raise', 770), ('preflop', 'call', 924), ('flop', 'raise', 2330), ('flop', 'call', 2330), ('turn', 'raise', 8471), ('river', 'all_in', 4085)]
+
+  [river_lost] seed 108:
+    hand_num: 126
+    prior_stack: 31
+    delta: -31
+    pf_raises: 0
+    saw_flop: True
+    saw_turn: True
+    saw_river: True
+    cand_allin_street: None
+    biggest_call_amount: 0
+    biggest_call_street: None
+    multiway: False
+    community_cards: ['Qh', '3h', 'Tc', 'Qs', '9s']
+    cand_actions: [('preflop', 'big_blind', 31)]
+
+  [turn_stackoff_hu] seed 109:
+    hand_num: 130
+    prior_stack: 27186
+    delta: -27186
+    pf_raises: 1
+    saw_flop: True
+    saw_turn: True
+    saw_river: True
+    cand_allin_street: turn
+    biggest_call_amount: 0
+    biggest_call_street: None
+    multiway: False
+    community_cards: ['Ac', '2c', '4c', '2d', '8h']
+    cand_actions: [('preflop', 'small_blind', 50), ('preflop', 'raise', 300), ('flop', 'raise', 1847), ('turn', 'raise', 11760), ('turn', 'all_in', 25039)]
+
+  [preflop_4bet_pot] seed 156:
+    hand_num: 126
+    prior_stack: 12692
+    delta: -12692
+    pf_raises: 4
+    saw_flop: True
+    saw_turn: False
+    saw_river: True
+    cand_allin_street: preflop
+    biggest_call_amount: 0
+    biggest_call_street: None
+    multiway: True
+    community_cards: ['4c', 'Jd', '7s', '5s', '9d']
+    cand_actions: [('preflop', 'big_blind', 100), ('preflop', 'raise', 875), ('preflop', 'all_in', 12692)]

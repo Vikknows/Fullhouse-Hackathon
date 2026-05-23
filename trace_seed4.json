@@ -1,0 +1,7453 @@
+{
+  "bot": "v3bot",
+  "seed": 4,
+  "final_delta": 2627,
+  "hands": [
+    {
+      "hand_num": 0,
+      "stacks_before": {
+        "v3bot": 10000,
+        "v1bot": 10000,
+        "template": 10000,
+        "shark": 10000,
+        "aggressor": 10000,
+        "mathematician": 10000
+      },
+      "stacks_after": {
+        "v3bot": 10000,
+        "v1bot": 9950,
+        "template": 9900,
+        "shark": 10000,
+        "aggressor": 10150,
+        "mathematician": 10000
+      },
+      "actions": [
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 10000,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 10000,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 10000,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "5s",
+            "Ts"
+          ],
+          "board": [],
+          "stack": 10000,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 50,
+          "can_check": false,
+          "cards": [
+            "7c",
+            "4h"
+          ],
+          "board": [],
+          "stack": 9950,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [],
+          "stack": 9900,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "flop",
+          "pot": 250,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Kd",
+            "6c",
+            "2c"
+          ],
+          "stack": 9900,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "flop",
+          "pot": 250,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Kd",
+            "6c",
+            "2c"
+          ],
+          "stack": 9900,
+          "action": {
+            "action": "raise",
+            "amount": 200
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "flop",
+          "pot": 450,
+          "owed": 200,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "Kd",
+            "6c",
+            "2c"
+          ],
+          "stack": 9900,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 1,
+      "stacks_before": {
+        "v3bot": 10000,
+        "v1bot": 9950,
+        "template": 9900,
+        "shark": 10000,
+        "aggressor": 10150,
+        "mathematician": 10000
+      },
+      "stacks_after": {
+        "v3bot": 10000,
+        "v1bot": 20050,
+        "template": 9850,
+        "shark": 9900,
+        "aggressor": 200,
+        "mathematician": 10000
+      },
+      "actions": [
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 10150,
+          "action": {
+            "action": "raise",
+            "amount": 800
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 950,
+          "owed": 800,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 10000,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 950,
+          "owed": 800,
+          "can_check": false,
+          "cards": [
+            "Jc",
+            "As"
+          ],
+          "board": [],
+          "stack": 10000,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 950,
+          "owed": 800,
+          "can_check": false,
+          "cards": [
+            "Qh",
+            "Qc"
+          ],
+          "board": [],
+          "stack": 9950,
+          "action": {
+            "action": "raise",
+            "amount": 2800
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 3750,
+          "owed": 2750,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9850,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 3750,
+          "owed": 2700,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9900,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 3750,
+          "owed": 2000,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9350,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "flop",
+          "pot": 5750,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "5h",
+            "4s",
+            "Th"
+          ],
+          "stack": 7350,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "flop",
+          "pot": 5750,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "Qh",
+            "Qc"
+          ],
+          "board": [
+            "5h",
+            "4s",
+            "Th"
+          ],
+          "stack": 7150,
+          "action": {
+            "action": "raise",
+            "amount": 1922
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "aggressor",
+          "street": "flop",
+          "pot": 7672,
+          "owed": 1922,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "5h",
+            "4s",
+            "Th"
+          ],
+          "stack": 7350,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "turn",
+          "pot": 9594,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "5h",
+            "4s",
+            "Th",
+            "4c"
+          ],
+          "stack": 5428,
+          "action": {
+            "action": "raise",
+            "amount": 200
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "turn",
+          "pot": 9794,
+          "owed": 200,
+          "can_check": false,
+          "cards": [
+            "Qh",
+            "Qc"
+          ],
+          "board": [
+            "5h",
+            "4s",
+            "Th",
+            "4c"
+          ],
+          "stack": 5228,
+          "action": {
+            "action": "raise",
+            "amount": 4117
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "aggressor",
+          "street": "turn",
+          "pot": 13911,
+          "owed": 3917,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "5h",
+            "4s",
+            "Th",
+            "4c"
+          ],
+          "stack": 5228,
+          "action": {
+            "action": "raise",
+            "amount": 8034
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "river",
+          "pot": 19139,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "Qh",
+            "Qc"
+          ],
+          "board": [
+            "5h",
+            "4s",
+            "Th",
+            "4c",
+            "8d"
+          ],
+          "stack": 1111,
+          "action": {
+            "action": "all_in"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 2,
+      "stacks_before": {
+        "v3bot": 10000,
+        "v1bot": 20050,
+        "template": 9850,
+        "shark": 9900,
+        "aggressor": 200,
+        "mathematician": 10000
+      },
+      "stacks_after": {
+        "v3bot": 10000,
+        "v1bot": 20050,
+        "template": 9850,
+        "shark": 9850,
+        "aggressor": 250,
+        "mathematician": 10000
+      },
+      "actions": [
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 10000,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "3c",
+            "8h"
+          ],
+          "board": [],
+          "stack": 10000,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "Kh",
+            "3h"
+          ],
+          "board": [],
+          "stack": 20050,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9850,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9850,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 3,
+      "stacks_before": {
+        "v3bot": 10000,
+        "v1bot": 20050,
+        "template": 9850,
+        "shark": 9850,
+        "aggressor": 250,
+        "mathematician": 10000
+      },
+      "stacks_after": {
+        "v3bot": 10000,
+        "v1bot": 19790,
+        "template": 9850,
+        "shark": 9610,
+        "aggressor": 850,
+        "mathematician": 9900
+      },
+      "actions": [
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "6s",
+            "9h"
+          ],
+          "board": [],
+          "stack": 10000,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "4c",
+            "4s"
+          ],
+          "board": [],
+          "stack": 20050,
+          "action": {
+            "action": "raise",
+            "amount": 260
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 410,
+          "owed": 260,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9850,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 410,
+          "owed": 260,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9850,
+          "action": {
+            "action": "raise",
+            "amount": 1260
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 1670,
+          "owed": 1210,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 200,
+          "action": {
+            "action": "raise",
+            "amount": 2260
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 1870,
+          "owed": 1160,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9900,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 1870,
+          "owed": 1000,
+          "can_check": false,
+          "cards": [
+            "4c",
+            "4s"
+          ],
+          "board": [],
+          "stack": 19790,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "flop",
+          "pot": 1870,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "8c",
+            "Ks",
+            "Jc"
+          ],
+          "stack": 8590,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "turn",
+          "pot": 1870,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "8c",
+            "Ks",
+            "Jc",
+            "2s"
+          ],
+          "stack": 8590,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "river",
+          "pot": 1870,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "8c",
+            "Ks",
+            "Jc",
+            "2s",
+            "3s"
+          ],
+          "stack": 8590,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 4,
+      "stacks_before": {
+        "v3bot": 10000,
+        "v1bot": 19790,
+        "template": 9850,
+        "shark": 9610,
+        "aggressor": 850,
+        "mathematician": 9900
+      },
+      "stacks_after": {
+        "v3bot": 9900,
+        "v1bot": 19790,
+        "template": 9850,
+        "shark": 9610,
+        "aggressor": 1000,
+        "mathematician": 9850
+      },
+      "actions": [
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "Ks",
+            "6c"
+          ],
+          "board": [],
+          "stack": 19790,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9850,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9610,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 850,
+          "action": {
+            "action": "raise",
+            "amount": 400
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 550,
+          "owed": 350,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9850,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 550,
+          "owed": 300,
+          "can_check": false,
+          "cards": [
+            "8h",
+            "9h"
+          ],
+          "board": [],
+          "stack": 9900,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 5,
+      "stacks_before": {
+        "v3bot": 9900,
+        "v1bot": 19790,
+        "template": 9850,
+        "shark": 9610,
+        "aggressor": 1000,
+        "mathematician": 9850
+      },
+      "stacks_after": {
+        "v3bot": 9850,
+        "v1bot": 18790,
+        "template": 9850,
+        "shark": 9610,
+        "aggressor": 2050,
+        "mathematician": 9850
+      },
+      "actions": [
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9850,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9610,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 1000,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9850,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 50,
+          "can_check": false,
+          "cards": [
+            "4d",
+            "Kc"
+          ],
+          "board": [],
+          "stack": 9850,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "7s",
+            "7h"
+          ],
+          "board": [],
+          "stack": 19690,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "flop",
+          "pot": 250,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "7s",
+            "7h"
+          ],
+          "board": [
+            "Ac",
+            "9c",
+            "2h"
+          ],
+          "stack": 19690,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "aggressor",
+          "street": "flop",
+          "pot": 250,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Ac",
+            "9c",
+            "2h"
+          ],
+          "stack": 900,
+          "action": {
+            "action": "raise",
+            "amount": 200
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "flop",
+          "pot": 450,
+          "owed": 200,
+          "can_check": false,
+          "cards": [
+            "7s",
+            "7h"
+          ],
+          "board": [
+            "Ac",
+            "9c",
+            "2h"
+          ],
+          "stack": 19690,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "v1bot",
+          "street": "turn",
+          "pot": 650,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "7s",
+            "7h"
+          ],
+          "board": [
+            "Ac",
+            "9c",
+            "2h",
+            "5s"
+          ],
+          "stack": 19490,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "aggressor",
+          "street": "turn",
+          "pot": 650,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Ac",
+            "9c",
+            "2h",
+            "5s"
+          ],
+          "stack": 700,
+          "action": {
+            "action": "raise",
+            "amount": 200
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "turn",
+          "pot": 850,
+          "owed": 200,
+          "can_check": false,
+          "cards": [
+            "7s",
+            "7h"
+          ],
+          "board": [
+            "Ac",
+            "9c",
+            "2h",
+            "5s"
+          ],
+          "stack": 19490,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "v1bot",
+          "street": "river",
+          "pot": 1050,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "7s",
+            "7h"
+          ],
+          "board": [
+            "Ac",
+            "9c",
+            "2h",
+            "5s",
+            "5h"
+          ],
+          "stack": 19290,
+          "action": {
+            "action": "raise",
+            "amount": 600
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "river",
+          "pot": 1650,
+          "owed": 600,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "Ac",
+            "9c",
+            "2h",
+            "5s",
+            "5h"
+          ],
+          "stack": 500,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 6,
+      "stacks_before": {
+        "v3bot": 9850,
+        "v1bot": 18790,
+        "template": 9850,
+        "shark": 9610,
+        "aggressor": 2050,
+        "mathematician": 9850
+      },
+      "stacks_after": {
+        "v3bot": 9850,
+        "v1bot": 18740,
+        "template": 9750,
+        "shark": 9610,
+        "aggressor": 2200,
+        "mathematician": 9850
+      },
+      "actions": [
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9610,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 2050,
+          "action": {
+            "action": "raise",
+            "amount": 400
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 550,
+          "owed": 400,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9850,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 550,
+          "owed": 400,
+          "can_check": false,
+          "cards": [
+            "7h",
+            "Ts"
+          ],
+          "board": [],
+          "stack": 9850,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 550,
+          "owed": 350,
+          "can_check": false,
+          "cards": [
+            "9s",
+            "Kc"
+          ],
+          "board": [],
+          "stack": 18740,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 550,
+          "owed": 300,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9750,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 7,
+      "stacks_before": {
+        "v3bot": 9850,
+        "v1bot": 18740,
+        "template": 9750,
+        "shark": 9610,
+        "aggressor": 2200,
+        "mathematician": 9850
+      },
+      "stacks_after": {
+        "v3bot": 9150,
+        "v1bot": 18740,
+        "template": 9700,
+        "shark": 9510,
+        "aggressor": 3050,
+        "mathematician": 9850
+      },
+      "actions": [
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 2200,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9850,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "Qs",
+            "8s"
+          ],
+          "board": [],
+          "stack": 9850,
+          "action": {
+            "action": "raise",
+            "amount": 400
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 650,
+          "owed": 400,
+          "can_check": false,
+          "cards": [
+            "7h",
+            "Jd"
+          ],
+          "board": [],
+          "stack": 18740,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 650,
+          "owed": 350,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9700,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 650,
+          "owed": 300,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9510,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 650,
+          "owed": 300,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 2100,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "flop",
+          "pot": 950,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Jc",
+            "2h",
+            "Ts"
+          ],
+          "stack": 1800,
+          "action": {
+            "action": "raise",
+            "amount": 300
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "flop",
+          "pot": 1250,
+          "owed": 300,
+          "can_check": false,
+          "cards": [
+            "Qs",
+            "8s"
+          ],
+          "board": [
+            "Jc",
+            "2h",
+            "Ts"
+          ],
+          "stack": 9450,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "aggressor",
+          "street": "turn",
+          "pot": 1550,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Jc",
+            "2h",
+            "Ts",
+            "4h"
+          ],
+          "stack": 1500,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "turn",
+          "pot": 1550,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "Qs",
+            "8s"
+          ],
+          "board": [
+            "Jc",
+            "2h",
+            "Ts",
+            "4h"
+          ],
+          "stack": 9150,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "aggressor",
+          "street": "river",
+          "pot": 1550,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Jc",
+            "2h",
+            "Ts",
+            "4h",
+            "7c"
+          ],
+          "stack": 1500,
+          "action": {
+            "action": "raise",
+            "amount": 400
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "river",
+          "pot": 1950,
+          "owed": 400,
+          "can_check": false,
+          "cards": [
+            "Qs",
+            "8s"
+          ],
+          "board": [
+            "Jc",
+            "2h",
+            "Ts",
+            "4h",
+            "7c"
+          ],
+          "stack": 9150,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 1
+        }
+      ]
+    },
+    {
+      "hand_num": 8,
+      "stacks_before": {
+        "v3bot": 9150,
+        "v1bot": 18740,
+        "template": 9700,
+        "shark": 9510,
+        "aggressor": 3050,
+        "mathematician": 9850
+      },
+      "stacks_after": {
+        "v3bot": 9150,
+        "v1bot": 18740,
+        "template": 9700,
+        "shark": 9460,
+        "aggressor": 3100,
+        "mathematician": 9850
+      },
+      "actions": [
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9850,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "2c",
+            "4h"
+          ],
+          "board": [],
+          "stack": 9150,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "Kd",
+            "5h"
+          ],
+          "board": [],
+          "stack": 18740,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9700,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9460,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 9,
+      "stacks_before": {
+        "v3bot": 9150,
+        "v1bot": 18740,
+        "template": 9700,
+        "shark": 9460,
+        "aggressor": 3100,
+        "mathematician": 9850
+      },
+      "stacks_after": {
+        "v3bot": 9150,
+        "v1bot": 18740,
+        "template": 9700,
+        "shark": 9460,
+        "aggressor": 3200,
+        "mathematician": 9750
+      },
+      "actions": [
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "5c",
+            "Tc"
+          ],
+          "board": [],
+          "stack": 9150,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "6d",
+            "9d"
+          ],
+          "board": [],
+          "stack": 18740,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9700,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9460,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 3050,
+          "action": {
+            "action": "raise",
+            "amount": 800
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 900,
+          "owed": 700,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9750,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 10,
+      "stacks_before": {
+        "v3bot": 9150,
+        "v1bot": 18740,
+        "template": 9700,
+        "shark": 9460,
+        "aggressor": 3200,
+        "mathematician": 9750
+      },
+      "stacks_after": {
+        "v3bot": 9050,
+        "v1bot": 18740,
+        "template": 9700,
+        "shark": 9460,
+        "aggressor": 3350,
+        "mathematician": 9700
+      },
+      "actions": [
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "9h",
+            "Jd"
+          ],
+          "board": [],
+          "stack": 18740,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9700,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9460,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 3200,
+          "action": {
+            "action": "raise",
+            "amount": 400
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 550,
+          "owed": 350,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9700,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 550,
+          "owed": 300,
+          "can_check": false,
+          "cards": [
+            "Ad",
+            "5h"
+          ],
+          "board": [],
+          "stack": 9050,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 11,
+      "stacks_before": {
+        "v3bot": 9050,
+        "v1bot": 18740,
+        "template": 9700,
+        "shark": 9460,
+        "aggressor": 3350,
+        "mathematician": 9700
+      },
+      "stacks_after": {
+        "v3bot": 9000,
+        "v1bot": 16093,
+        "template": 9700,
+        "shark": 9460,
+        "aggressor": 6047,
+        "mathematician": 9700
+      },
+      "actions": [
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9700,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9460,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 3350,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9700,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 50,
+          "can_check": false,
+          "cards": [
+            "3h",
+            "5d"
+          ],
+          "board": [],
+          "stack": 9000,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "5c",
+            "Qd"
+          ],
+          "board": [],
+          "stack": 18640,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "flop",
+          "pot": 250,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "5c",
+            "Qd"
+          ],
+          "board": [
+            "3d",
+            "5s",
+            "Tc"
+          ],
+          "stack": 18640,
+          "action": {
+            "action": "raise",
+            "amount": 171
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "aggressor",
+          "street": "flop",
+          "pot": 421,
+          "owed": 171,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "3d",
+            "5s",
+            "Tc"
+          ],
+          "stack": 3250,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "turn",
+          "pot": 592,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "5c",
+            "Qd"
+          ],
+          "board": [
+            "3d",
+            "5s",
+            "Tc",
+            "Jc"
+          ],
+          "stack": 18469,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "aggressor",
+          "street": "turn",
+          "pot": 592,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "3d",
+            "5s",
+            "Tc",
+            "Jc"
+          ],
+          "stack": 3079,
+          "action": {
+            "action": "raise",
+            "amount": 200
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "turn",
+          "pot": 792,
+          "owed": 200,
+          "can_check": false,
+          "cards": [
+            "5c",
+            "Qd"
+          ],
+          "board": [
+            "3d",
+            "5s",
+            "Tc",
+            "Jc"
+          ],
+          "stack": 18469,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "v1bot",
+          "street": "river",
+          "pot": 992,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "5c",
+            "Qd"
+          ],
+          "board": [
+            "3d",
+            "5s",
+            "Tc",
+            "Jc",
+            "7s"
+          ],
+          "stack": 18269,
+          "action": {
+            "action": "raise",
+            "amount": 544
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "river",
+          "pot": 1536,
+          "owed": 544,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "3d",
+            "5s",
+            "Tc",
+            "Jc",
+            "7s"
+          ],
+          "stack": 2879,
+          "action": {
+            "action": "raise",
+            "amount": 2176
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "river",
+          "pot": 3712,
+          "owed": 1632,
+          "can_check": false,
+          "cards": [
+            "5c",
+            "Qd"
+          ],
+          "board": [
+            "3d",
+            "5s",
+            "Tc",
+            "Jc",
+            "7s"
+          ],
+          "stack": 17725,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 12,
+      "stacks_before": {
+        "v3bot": 9000,
+        "v1bot": 16093,
+        "template": 9700,
+        "shark": 9460,
+        "aggressor": 6047,
+        "mathematician": 9700
+      },
+      "stacks_after": {
+        "v3bot": 9000,
+        "v1bot": 16043,
+        "template": 9600,
+        "shark": 9460,
+        "aggressor": 6197,
+        "mathematician": 9700
+      },
+      "actions": [
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9460,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 6047,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9700,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "3s",
+            "Tc"
+          ],
+          "board": [],
+          "stack": 9000,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 50,
+          "can_check": false,
+          "cards": [
+            "7d",
+            "4h"
+          ],
+          "board": [],
+          "stack": 16043,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [],
+          "stack": 9600,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "flop",
+          "pot": 250,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Td",
+            "3c",
+            "3d"
+          ],
+          "stack": 9600,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "flop",
+          "pot": 250,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Td",
+            "3c",
+            "3d"
+          ],
+          "stack": 5947,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "turn",
+          "pot": 250,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Td",
+            "3c",
+            "3d",
+            "Jc"
+          ],
+          "stack": 9600,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "turn",
+          "pot": 250,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Td",
+            "3c",
+            "3d",
+            "Jc"
+          ],
+          "stack": 5947,
+          "action": {
+            "action": "raise",
+            "amount": 200
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "turn",
+          "pot": 450,
+          "owed": 200,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "Td",
+            "3c",
+            "3d",
+            "Jc"
+          ],
+          "stack": 9600,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 13,
+      "stacks_before": {
+        "v3bot": 9000,
+        "v1bot": 16043,
+        "template": 9600,
+        "shark": 9460,
+        "aggressor": 6197,
+        "mathematician": 9700
+      },
+      "stacks_after": {
+        "v3bot": 9000,
+        "v1bot": 16043,
+        "template": 9550,
+        "shark": 9360,
+        "aggressor": 6347,
+        "mathematician": 9700
+      },
+      "actions": [
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 6197,
+          "action": {
+            "action": "raise",
+            "amount": 600
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 750,
+          "owed": 600,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9700,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 750,
+          "owed": 600,
+          "can_check": false,
+          "cards": [
+            "3h",
+            "Qs"
+          ],
+          "board": [],
+          "stack": 9000,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 750,
+          "owed": 600,
+          "can_check": false,
+          "cards": [
+            "6c",
+            "3c"
+          ],
+          "board": [],
+          "stack": 16043,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 750,
+          "owed": 550,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9550,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 750,
+          "owed": 500,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9360,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 14,
+      "stacks_before": {
+        "v3bot": 9000,
+        "v1bot": 16043,
+        "template": 9550,
+        "shark": 9360,
+        "aggressor": 6347,
+        "mathematician": 9700
+      },
+      "stacks_after": {
+        "v3bot": 9000,
+        "v1bot": 16043,
+        "template": 9550,
+        "shark": 9310,
+        "aggressor": 6397,
+        "mathematician": 9700
+      },
+      "actions": [
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9700,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "7h",
+            "2s"
+          ],
+          "board": [],
+          "stack": 9000,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "4d",
+            "Jd"
+          ],
+          "board": [],
+          "stack": 16043,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9550,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9310,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 15,
+      "stacks_before": {
+        "v3bot": 9000,
+        "v1bot": 16043,
+        "template": 9550,
+        "shark": 9310,
+        "aggressor": 6397,
+        "mathematician": 9700
+      },
+      "stacks_after": {
+        "v3bot": 9000,
+        "v1bot": 16043,
+        "template": 9550,
+        "shark": 9310,
+        "aggressor": 6497,
+        "mathematician": 9600
+      },
+      "actions": [
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "7s",
+            "Kc"
+          ],
+          "board": [],
+          "stack": 9000,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "Th",
+            "4h"
+          ],
+          "board": [],
+          "stack": 16043,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9550,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9310,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 6347,
+          "action": {
+            "action": "raise",
+            "amount": 800
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 900,
+          "owed": 700,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9600,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 16,
+      "stacks_before": {
+        "v3bot": 9000,
+        "v1bot": 16043,
+        "template": 9550,
+        "shark": 9310,
+        "aggressor": 6497,
+        "mathematician": 9600
+      },
+      "stacks_after": {
+        "v3bot": 8500,
+        "v1bot": 16043,
+        "template": 9550,
+        "shark": 9310,
+        "aggressor": 7097,
+        "mathematician": 9500
+      },
+      "actions": [
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "5c",
+            "2h"
+          ],
+          "board": [],
+          "stack": 16043,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9550,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9310,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 6497,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 250,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9550,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 300,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "2d",
+            "8d"
+          ],
+          "board": [],
+          "stack": 8900,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "flop",
+          "pot": 300,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "5h",
+            "3h",
+            "5d"
+          ],
+          "stack": 9500,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "flop",
+          "pot": 300,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "2d",
+            "8d"
+          ],
+          "board": [
+            "5h",
+            "3h",
+            "5d"
+          ],
+          "stack": 8900,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 4
+        },
+        {
+          "bot": "aggressor",
+          "street": "flop",
+          "pot": 300,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "5h",
+            "3h",
+            "5d"
+          ],
+          "stack": 6397,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "turn",
+          "pot": 300,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "5h",
+            "3h",
+            "5d",
+            "2c"
+          ],
+          "stack": 9500,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "turn",
+          "pot": 300,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "2d",
+            "8d"
+          ],
+          "board": [
+            "5h",
+            "3h",
+            "5d",
+            "2c"
+          ],
+          "stack": 8900,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 4
+        },
+        {
+          "bot": "aggressor",
+          "street": "turn",
+          "pot": 300,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "5h",
+            "3h",
+            "5d",
+            "2c"
+          ],
+          "stack": 6397,
+          "action": {
+            "action": "raise",
+            "amount": 200
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "turn",
+          "pot": 500,
+          "owed": 200,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "5h",
+            "3h",
+            "5d",
+            "2c"
+          ],
+          "stack": 9500,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "turn",
+          "pot": 500,
+          "owed": 200,
+          "can_check": false,
+          "cards": [
+            "2d",
+            "8d"
+          ],
+          "board": [
+            "5h",
+            "3h",
+            "5d",
+            "2c"
+          ],
+          "stack": 8900,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 3
+        },
+        {
+          "bot": "v3bot",
+          "street": "river",
+          "pot": 700,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "2d",
+            "8d"
+          ],
+          "board": [
+            "5h",
+            "3h",
+            "5d",
+            "2c",
+            "4h"
+          ],
+          "stack": 8700,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "river",
+          "pot": 700,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "5h",
+            "3h",
+            "5d",
+            "2c",
+            "4h"
+          ],
+          "stack": 6197,
+          "action": {
+            "action": "raise",
+            "amount": 200
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "river",
+          "pot": 900,
+          "owed": 200,
+          "can_check": false,
+          "cards": [
+            "2d",
+            "8d"
+          ],
+          "board": [
+            "5h",
+            "3h",
+            "5d",
+            "2c",
+            "4h"
+          ],
+          "stack": 8700,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 1
+        }
+      ]
+    },
+    {
+      "hand_num": 17,
+      "stacks_before": {
+        "v3bot": 8500,
+        "v1bot": 16043,
+        "template": 9550,
+        "shark": 9310,
+        "aggressor": 7097,
+        "mathematician": 9500
+      },
+      "stacks_after": {
+        "v3bot": 8450,
+        "v1bot": 15943,
+        "template": 9550,
+        "shark": 9310,
+        "aggressor": 7247,
+        "mathematician": 9500
+      },
+      "actions": [
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9550,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9310,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 7097,
+          "action": {
+            "action": "raise",
+            "amount": 800
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 950,
+          "owed": 800,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9500,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 950,
+          "owed": 750,
+          "can_check": false,
+          "cards": [
+            "Tc",
+            "6s"
+          ],
+          "board": [],
+          "stack": 8450,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 950,
+          "owed": 700,
+          "can_check": false,
+          "cards": [
+            "6h",
+            "Jh"
+          ],
+          "board": [],
+          "stack": 15943,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 18,
+      "stacks_before": {
+        "v3bot": 8450,
+        "v1bot": 15943,
+        "template": 9550,
+        "shark": 9310,
+        "aggressor": 7247,
+        "mathematician": 9500
+      },
+      "stacks_after": {
+        "v3bot": 4950,
+        "v1bot": 15893,
+        "template": 9450,
+        "shark": 9310,
+        "aggressor": 10897,
+        "mathematician": 9500
+      },
+      "actions": [
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9310,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 7247,
+          "action": {
+            "action": "raise",
+            "amount": 800
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 950,
+          "owed": 800,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9500,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 950,
+          "owed": 800,
+          "can_check": false,
+          "cards": [
+            "9d",
+            "Qd"
+          ],
+          "board": [],
+          "stack": 8450,
+          "action": {
+            "action": "raise",
+            "amount": 2800
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 3750,
+          "owed": 2750,
+          "can_check": false,
+          "cards": [
+            "6h",
+            "7s"
+          ],
+          "board": [],
+          "stack": 15893,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 3750,
+          "owed": 2700,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9450,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 3750,
+          "owed": 2000,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 6447,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "flop",
+          "pot": 5750,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Ad",
+            "2h",
+            "Ks"
+          ],
+          "stack": 4447,
+          "action": {
+            "action": "raise",
+            "amount": 300
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "flop",
+          "pot": 6050,
+          "owed": 300,
+          "can_check": false,
+          "cards": [
+            "9d",
+            "Qd"
+          ],
+          "board": [
+            "Ad",
+            "2h",
+            "Ks"
+          ],
+          "stack": 5650,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 3
+        },
+        {
+          "bot": "aggressor",
+          "street": "turn",
+          "pot": 6350,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Ad",
+            "2h",
+            "Ks",
+            "8s"
+          ],
+          "stack": 4147,
+          "action": {
+            "action": "raise",
+            "amount": 400
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "turn",
+          "pot": 6750,
+          "owed": 400,
+          "can_check": false,
+          "cards": [
+            "9d",
+            "Qd"
+          ],
+          "board": [
+            "Ad",
+            "2h",
+            "Ks",
+            "8s"
+          ],
+          "stack": 5350,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 3
+        },
+        {
+          "bot": "aggressor",
+          "street": "river",
+          "pot": 7150,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Ad",
+            "2h",
+            "Ks",
+            "8s",
+            "6c"
+          ],
+          "stack": 3747,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "river",
+          "pot": 7150,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "9d",
+            "Qd"
+          ],
+          "board": [
+            "Ad",
+            "2h",
+            "Ks",
+            "8s",
+            "6c"
+          ],
+          "stack": 4950,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 1
+        }
+      ]
+    },
+    {
+      "hand_num": 19,
+      "stacks_before": {
+        "v3bot": 4950,
+        "v1bot": 15893,
+        "template": 9450,
+        "shark": 9310,
+        "aggressor": 10897,
+        "mathematician": 9500
+      },
+      "stacks_after": {
+        "v3bot": 4950,
+        "v1bot": 15893,
+        "template": 9400,
+        "shark": 9210,
+        "aggressor": 11047,
+        "mathematician": 9500
+      },
+      "actions": [
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 10897,
+          "action": {
+            "action": "raise",
+            "amount": 800
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 950,
+          "owed": 800,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9500,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 950,
+          "owed": 800,
+          "can_check": false,
+          "cards": [
+            "Th",
+            "9s"
+          ],
+          "board": [],
+          "stack": 4950,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 950,
+          "owed": 800,
+          "can_check": false,
+          "cards": [
+            "Ks",
+            "4d"
+          ],
+          "board": [],
+          "stack": 15893,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 950,
+          "owed": 750,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9400,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 950,
+          "owed": 700,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9210,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 20,
+      "stacks_before": {
+        "v3bot": 4950,
+        "v1bot": 15893,
+        "template": 9400,
+        "shark": 9210,
+        "aggressor": 11047,
+        "mathematician": 9500
+      },
+      "stacks_after": {
+        "v3bot": 4950,
+        "v1bot": 15893,
+        "template": 9400,
+        "shark": 9160,
+        "aggressor": 11097,
+        "mathematician": 9500
+      },
+      "actions": [
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9500,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "8h",
+            "Kd"
+          ],
+          "board": [],
+          "stack": 4950,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "7s",
+            "5d"
+          ],
+          "board": [],
+          "stack": 15893,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9400,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9160,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 21,
+      "stacks_before": {
+        "v3bot": 4950,
+        "v1bot": 15893,
+        "template": 9400,
+        "shark": 9160,
+        "aggressor": 11097,
+        "mathematician": 9500
+      },
+      "stacks_after": {
+        "v3bot": 4950,
+        "v1bot": 15893,
+        "template": 9400,
+        "shark": 9160,
+        "aggressor": 11197,
+        "mathematician": 9400
+      },
+      "actions": [
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "8c",
+            "6d"
+          ],
+          "board": [],
+          "stack": 4950,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "8h",
+            "Ad"
+          ],
+          "board": [],
+          "stack": 15893,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9400,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9160,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 11047,
+          "action": {
+            "action": "raise",
+            "amount": 600
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 700,
+          "owed": 500,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9400,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 22,
+      "stacks_before": {
+        "v3bot": 4950,
+        "v1bot": 15893,
+        "template": 9400,
+        "shark": 9160,
+        "aggressor": 11197,
+        "mathematician": 9400
+      },
+      "stacks_after": {
+        "v3bot": 4850,
+        "v1bot": 28050,
+        "template": 9400,
+        "shark": 9160,
+        "aggressor": 0,
+        "mathematician": 8540
+      },
+      "actions": [
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "Kd",
+            "Jd"
+          ],
+          "board": [],
+          "stack": 15893,
+          "action": {
+            "action": "raise",
+            "amount": 260
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 410,
+          "owed": 260,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9400,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 410,
+          "owed": 260,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9160,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "aggressor",
+          "street": "preflop",
+          "pot": 410,
+          "owed": 260,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 11197,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 670,
+          "owed": 210,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9350,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 880,
+          "owed": 160,
+          "can_check": false,
+          "cards": [
+            "3d",
+            "As"
+          ],
+          "board": [],
+          "stack": 4850,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "flop",
+          "pot": 880,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Ah",
+            "Qd",
+            "8s"
+          ],
+          "stack": 9140,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "flop",
+          "pot": 880,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "Kd",
+            "Jd"
+          ],
+          "board": [
+            "Ah",
+            "Qd",
+            "8s"
+          ],
+          "stack": 15633,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 4
+        },
+        {
+          "bot": "aggressor",
+          "street": "flop",
+          "pot": 880,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Ah",
+            "Qd",
+            "8s"
+          ],
+          "stack": 10937,
+          "action": {
+            "action": "raise",
+            "amount": 200
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "flop",
+          "pot": 1080,
+          "owed": 200,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "Ah",
+            "Qd",
+            "8s"
+          ],
+          "stack": 9140,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "flop",
+          "pot": 1280,
+          "owed": 200,
+          "can_check": false,
+          "cards": [
+            "Kd",
+            "Jd"
+          ],
+          "board": [
+            "Ah",
+            "Qd",
+            "8s"
+          ],
+          "stack": 15633,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 4
+        },
+        {
+          "bot": "mathematician",
+          "street": "turn",
+          "pot": 1480,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Ah",
+            "Qd",
+            "8s",
+            "Jc"
+          ],
+          "stack": 8940,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "turn",
+          "pot": 1480,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "Kd",
+            "Jd"
+          ],
+          "board": [
+            "Ah",
+            "Qd",
+            "8s",
+            "Jc"
+          ],
+          "stack": 15433,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 4
+        },
+        {
+          "bot": "aggressor",
+          "street": "turn",
+          "pot": 1480,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Ah",
+            "Qd",
+            "8s",
+            "Jc"
+          ],
+          "stack": 10737,
+          "action": {
+            "action": "raise",
+            "amount": 400
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "turn",
+          "pot": 1880,
+          "owed": 400,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "Ah",
+            "Qd",
+            "8s",
+            "Jc"
+          ],
+          "stack": 8940,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "turn",
+          "pot": 2280,
+          "owed": 400,
+          "can_check": false,
+          "cards": [
+            "Kd",
+            "Jd"
+          ],
+          "board": [
+            "Ah",
+            "Qd",
+            "8s",
+            "Jc"
+          ],
+          "stack": 15433,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 4
+        },
+        {
+          "bot": "mathematician",
+          "street": "river",
+          "pot": 2680,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Ah",
+            "Qd",
+            "8s",
+            "Jc",
+            "Th"
+          ],
+          "stack": 8540,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "river",
+          "pot": 2680,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "Kd",
+            "Jd"
+          ],
+          "board": [
+            "Ah",
+            "Qd",
+            "8s",
+            "Jc",
+            "Th"
+          ],
+          "stack": 15033,
+          "action": {
+            "action": "raise",
+            "amount": 2298
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "aggressor",
+          "street": "river",
+          "pot": 4978,
+          "owed": 2298,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "Ah",
+            "Qd",
+            "8s",
+            "Jc",
+            "Th"
+          ],
+          "stack": 10337,
+          "action": {
+            "action": "raise",
+            "amount": 10337
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "river",
+          "pot": 15315,
+          "owed": 10337,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "Ah",
+            "Qd",
+            "8s",
+            "Jc",
+            "Th"
+          ],
+          "stack": 8540,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "river",
+          "pot": 15315,
+          "owed": 8039,
+          "can_check": false,
+          "cards": [
+            "Kd",
+            "Jd"
+          ],
+          "board": [
+            "Ah",
+            "Qd",
+            "8s",
+            "Jc",
+            "Th"
+          ],
+          "stack": 12735,
+          "action": {
+            "action": "all_in"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 23,
+      "stacks_before": {
+        "v3bot": 4850,
+        "v1bot": 28050,
+        "template": 9400,
+        "shark": 9160,
+        "aggressor": 0,
+        "mathematician": 8540
+      },
+      "stacks_after": {
+        "v3bot": 4950,
+        "v1bot": 28050,
+        "template": 9400,
+        "shark": 9160,
+        "aggressor": 0,
+        "mathematician": 8440
+      },
+      "actions": [
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "4c",
+            "Td"
+          ],
+          "board": [],
+          "stack": 28050,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9400,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9160,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8490,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "2c",
+            "Kh"
+          ],
+          "board": [],
+          "stack": 4750,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "flop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Qd",
+            "Jd",
+            "4s"
+          ],
+          "stack": 8440,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "flop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "2c",
+            "Kh"
+          ],
+          "board": [
+            "Qd",
+            "Jd",
+            "4s"
+          ],
+          "stack": 4750,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "mathematician",
+          "street": "turn",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Qd",
+            "Jd",
+            "4s",
+            "Kc"
+          ],
+          "stack": 8440,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "turn",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "2c",
+            "Kh"
+          ],
+          "board": [
+            "Qd",
+            "Jd",
+            "4s",
+            "Kc"
+          ],
+          "stack": 4750,
+          "action": {
+            "action": "raise",
+            "amount": 131
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "mathematician",
+          "street": "turn",
+          "pot": 331,
+          "owed": 131,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "Qd",
+            "Jd",
+            "4s",
+            "Kc"
+          ],
+          "stack": 8440,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 24,
+      "stacks_before": {
+        "v3bot": 4950,
+        "v1bot": 28050,
+        "template": 9400,
+        "shark": 9160,
+        "aggressor": 0,
+        "mathematician": 8440
+      },
+      "stacks_after": {
+        "v3bot": 4900,
+        "v1bot": 28100,
+        "template": 9400,
+        "shark": 9160,
+        "aggressor": 0,
+        "mathematician": 8440
+      },
+      "actions": [
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9400,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9160,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8440,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": [
+            "7c",
+            "Jc"
+          ],
+          "board": [],
+          "stack": 4900,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 25,
+      "stacks_before": {
+        "v3bot": 4900,
+        "v1bot": 28100,
+        "template": 9400,
+        "shark": 9160,
+        "aggressor": 0,
+        "mathematician": 8440
+      },
+      "stacks_after": {
+        "v3bot": 10020,
+        "v1bot": 23200,
+        "template": 9180,
+        "shark": 9160,
+        "aggressor": 0,
+        "mathematician": 8440
+      },
+      "actions": [
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9160,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8440,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "Ks",
+            "Js"
+          ],
+          "board": [],
+          "stack": 4900,
+          "action": {
+            "action": "raise",
+            "amount": 220
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 370,
+          "owed": 170,
+          "can_check": false,
+          "cards": [
+            "Kh",
+            "Qd"
+          ],
+          "board": [],
+          "stack": 28050,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 540,
+          "owed": 120,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9300,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "flop",
+          "pot": 660,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "Kh",
+            "Qd"
+          ],
+          "board": [
+            "Td",
+            "2d",
+            "Qc"
+          ],
+          "stack": 27880,
+          "action": {
+            "action": "raise",
+            "amount": 422
+          },
+          "decision_ms": 4
+        },
+        {
+          "bot": "template",
+          "street": "flop",
+          "pot": 1082,
+          "owed": 422,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "Td",
+            "2d",
+            "Qc"
+          ],
+          "stack": 9180,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "flop",
+          "pot": 1082,
+          "owed": 422,
+          "can_check": false,
+          "cards": [
+            "Ks",
+            "Js"
+          ],
+          "board": [
+            "Td",
+            "2d",
+            "Qc"
+          ],
+          "stack": 4680,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 3
+        },
+        {
+          "bot": "v1bot",
+          "street": "turn",
+          "pot": 1504,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "Kh",
+            "Qd"
+          ],
+          "board": [
+            "Td",
+            "2d",
+            "Qc",
+            "9h"
+          ],
+          "stack": 27458,
+          "action": {
+            "action": "raise",
+            "amount": 973
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "v3bot",
+          "street": "turn",
+          "pot": 2477,
+          "owed": 973,
+          "can_check": false,
+          "cards": [
+            "Ks",
+            "Js"
+          ],
+          "board": [
+            "Td",
+            "2d",
+            "Qc",
+            "9h"
+          ],
+          "stack": 4258,
+          "action": {
+            "action": "raise",
+            "amount": 1963
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "v1bot",
+          "street": "turn",
+          "pot": 4440,
+          "owed": 990,
+          "can_check": false,
+          "cards": [
+            "Kh",
+            "Qd"
+          ],
+          "board": [
+            "Td",
+            "2d",
+            "Qc",
+            "9h"
+          ],
+          "stack": 26485,
+          "action": {
+            "action": "raise",
+            "amount": 3739
+          },
+          "decision_ms": 3
+        },
+        {
+          "bot": "v3bot",
+          "street": "turn",
+          "pot": 7206,
+          "owed": 1776,
+          "can_check": false,
+          "cards": [
+            "Ks",
+            "Js"
+          ],
+          "board": [
+            "Td",
+            "2d",
+            "Qc",
+            "9h"
+          ],
+          "stack": 2295,
+          "action": {
+            "action": "all_in"
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "v1bot",
+          "street": "river",
+          "pot": 9501,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "Kh",
+            "Qd"
+          ],
+          "board": [
+            "Td",
+            "2d",
+            "Qc",
+            "9h",
+            "Ts"
+          ],
+          "stack": 23719,
+          "action": {
+            "action": "raise",
+            "amount": 7986
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 26,
+      "stacks_before": {
+        "v3bot": 10020,
+        "v1bot": 23200,
+        "template": 9180,
+        "shark": 9160,
+        "aggressor": 0,
+        "mathematician": 8440
+      },
+      "stacks_after": {
+        "v3bot": 10020,
+        "v1bot": 23350,
+        "template": 9130,
+        "shark": 9060,
+        "aggressor": 0,
+        "mathematician": 8440
+      },
+      "actions": [
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8440,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "3c",
+            "8c"
+          ],
+          "board": [],
+          "stack": 10020,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "Ks",
+            "Qh"
+          ],
+          "board": [],
+          "stack": 23200,
+          "action": {
+            "action": "raise",
+            "amount": 220
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 370,
+          "owed": 170,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9130,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 370,
+          "owed": 120,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9060,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 27,
+      "stacks_before": {
+        "v3bot": 10020,
+        "v1bot": 23350,
+        "template": 9130,
+        "shark": 9060,
+        "aggressor": 0,
+        "mathematician": 8440
+      },
+      "stacks_after": {
+        "v3bot": 10020,
+        "v1bot": 23350,
+        "template": 9130,
+        "shark": 9010,
+        "aggressor": 0,
+        "mathematician": 8490
+      },
+      "actions": [
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "Qd",
+            "3c"
+          ],
+          "board": [],
+          "stack": 10020,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "3s",
+            "Qs"
+          ],
+          "board": [],
+          "stack": 23350,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9130,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9010,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 28,
+      "stacks_before": {
+        "v3bot": 10020,
+        "v1bot": 23350,
+        "template": 9130,
+        "shark": 9010,
+        "aggressor": 0,
+        "mathematician": 8490
+      },
+      "stacks_after": {
+        "v3bot": 9920,
+        "v1bot": 23350,
+        "template": 9130,
+        "shark": 9010,
+        "aggressor": 0,
+        "mathematician": 8590
+      },
+      "actions": [
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "Jd",
+            "Kh"
+          ],
+          "board": [],
+          "stack": 23350,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9130,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9010,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8440,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "9s",
+            "6d"
+          ],
+          "board": [],
+          "stack": 9920,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "flop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "4h",
+            "Qd",
+            "2c"
+          ],
+          "stack": 8390,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "flop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "9s",
+            "6d"
+          ],
+          "board": [
+            "4h",
+            "Qd",
+            "2c"
+          ],
+          "stack": 9920,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 3
+        },
+        {
+          "bot": "mathematician",
+          "street": "turn",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "4h",
+            "Qd",
+            "2c",
+            "Kd"
+          ],
+          "stack": 8390,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "turn",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "9s",
+            "6d"
+          ],
+          "board": [
+            "4h",
+            "Qd",
+            "2c",
+            "Kd"
+          ],
+          "stack": 9920,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 3
+        },
+        {
+          "bot": "mathematician",
+          "street": "river",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "4h",
+            "Qd",
+            "2c",
+            "Kd",
+            "Td"
+          ],
+          "stack": 8390,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "river",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "9s",
+            "6d"
+          ],
+          "board": [
+            "4h",
+            "Qd",
+            "2c",
+            "Kd",
+            "Td"
+          ],
+          "stack": 9920,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 1
+        }
+      ]
+    },
+    {
+      "hand_num": 29,
+      "stacks_before": {
+        "v3bot": 9920,
+        "v1bot": 23350,
+        "template": 9130,
+        "shark": 9010,
+        "aggressor": 0,
+        "mathematician": 8590
+      },
+      "stacks_after": {
+        "v3bot": 9870,
+        "v1bot": 23400,
+        "template": 9130,
+        "shark": 9010,
+        "aggressor": 0,
+        "mathematician": 8590
+      },
+      "actions": [
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9130,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9010,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8590,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": [
+            "8c",
+            "Ts"
+          ],
+          "board": [],
+          "stack": 9870,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 30,
+      "stacks_before": {
+        "v3bot": 9870,
+        "v1bot": 23400,
+        "template": 9130,
+        "shark": 9010,
+        "aggressor": 0,
+        "mathematician": 8590
+      },
+      "stacks_after": {
+        "v3bot": 9870,
+        "v1bot": 23350,
+        "template": 9180,
+        "shark": 9010,
+        "aggressor": 0,
+        "mathematician": 8590
+      },
+      "actions": [
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9010,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8590,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "7c",
+            "Td"
+          ],
+          "board": [],
+          "stack": 9870,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": [
+            "Ah",
+            "6d"
+          ],
+          "board": [],
+          "stack": 23350,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 31,
+      "stacks_before": {
+        "v3bot": 9870,
+        "v1bot": 23350,
+        "template": 9180,
+        "shark": 9010,
+        "aggressor": 0,
+        "mathematician": 8590
+      },
+      "stacks_after": {
+        "v3bot": 9870,
+        "v1bot": 23500,
+        "template": 9130,
+        "shark": 8910,
+        "aggressor": 0,
+        "mathematician": 8590
+      },
+      "actions": [
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8590,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "Qc",
+            "3d"
+          ],
+          "board": [],
+          "stack": 9870,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "As",
+            "Ad"
+          ],
+          "board": [],
+          "stack": 23350,
+          "action": {
+            "action": "raise",
+            "amount": 220
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 370,
+          "owed": 170,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9130,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 370,
+          "owed": 120,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8910,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 32,
+      "stacks_before": {
+        "v3bot": 9870,
+        "v1bot": 23500,
+        "template": 9130,
+        "shark": 8910,
+        "aggressor": 0,
+        "mathematician": 8590
+      },
+      "stacks_after": {
+        "v3bot": 9870,
+        "v1bot": 23500,
+        "template": 9130,
+        "shark": 8860,
+        "aggressor": 0,
+        "mathematician": 8640
+      },
+      "actions": [
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "7c",
+            "9s"
+          ],
+          "board": [],
+          "stack": 9870,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "4c",
+            "Th"
+          ],
+          "board": [],
+          "stack": 23500,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9130,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8860,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 33,
+      "stacks_before": {
+        "v3bot": 9870,
+        "v1bot": 23500,
+        "template": 9130,
+        "shark": 8860,
+        "aggressor": 0,
+        "mathematician": 8640
+      },
+      "stacks_after": {
+        "v3bot": 9770,
+        "v1bot": 23500,
+        "template": 9130,
+        "shark": 8860,
+        "aggressor": 0,
+        "mathematician": 8740
+      },
+      "actions": [
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "8d",
+            "Ah"
+          ],
+          "board": [],
+          "stack": 23500,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9130,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8860,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8590,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "2d",
+            "7h"
+          ],
+          "board": [],
+          "stack": 9770,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "flop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "3c",
+            "Jh",
+            "5h"
+          ],
+          "stack": 8540,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "flop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "2d",
+            "7h"
+          ],
+          "board": [
+            "3c",
+            "Jh",
+            "5h"
+          ],
+          "stack": 9770,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 4
+        },
+        {
+          "bot": "mathematician",
+          "street": "turn",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "3c",
+            "Jh",
+            "5h",
+            "9h"
+          ],
+          "stack": 8540,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "turn",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "2d",
+            "7h"
+          ],
+          "board": [
+            "3c",
+            "Jh",
+            "5h",
+            "9h"
+          ],
+          "stack": 9770,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "mathematician",
+          "street": "river",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "3c",
+            "Jh",
+            "5h",
+            "9h",
+            "Jc"
+          ],
+          "stack": 8540,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "river",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "2d",
+            "7h"
+          ],
+          "board": [
+            "3c",
+            "Jh",
+            "5h",
+            "9h",
+            "Jc"
+          ],
+          "stack": 9770,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 34,
+      "stacks_before": {
+        "v3bot": 9770,
+        "v1bot": 23500,
+        "template": 9130,
+        "shark": 8860,
+        "aggressor": 0,
+        "mathematician": 8740
+      },
+      "stacks_after": {
+        "v3bot": 9870,
+        "v1bot": 23400,
+        "template": 9130,
+        "shark": 8860,
+        "aggressor": 0,
+        "mathematician": 8740
+      },
+      "actions": [
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9130,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8860,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8740,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": [
+            "Ad",
+            "Kc"
+          ],
+          "board": [],
+          "stack": 9720,
+          "action": {
+            "action": "raise",
+            "amount": 300
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 400,
+          "owed": 200,
+          "can_check": false,
+          "cards": [
+            "5c",
+            "3c"
+          ],
+          "board": [],
+          "stack": 23400,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 35,
+      "stacks_before": {
+        "v3bot": 9870,
+        "v1bot": 23400,
+        "template": 9130,
+        "shark": 8860,
+        "aggressor": 0,
+        "mathematician": 8740
+      },
+      "stacks_after": {
+        "v3bot": 9870,
+        "v1bot": 23350,
+        "template": 9180,
+        "shark": 8860,
+        "aggressor": 0,
+        "mathematician": 8740
+      },
+      "actions": [
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8860,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8740,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "6d",
+            "5c"
+          ],
+          "board": [],
+          "stack": 9870,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": [
+            "9c",
+            "6h"
+          ],
+          "board": [],
+          "stack": 23350,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 36,
+      "stacks_before": {
+        "v3bot": 9870,
+        "v1bot": 23350,
+        "template": 9180,
+        "shark": 8860,
+        "aggressor": 0,
+        "mathematician": 8740
+      },
+      "stacks_after": {
+        "v3bot": 9870,
+        "v1bot": 23500,
+        "template": 9130,
+        "shark": 8760,
+        "aggressor": 0,
+        "mathematician": 8740
+      },
+      "actions": [
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8740,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "9c",
+            "2h"
+          ],
+          "board": [],
+          "stack": 9870,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "Kd",
+            "Jh"
+          ],
+          "board": [],
+          "stack": 23350,
+          "action": {
+            "action": "raise",
+            "amount": 220
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 370,
+          "owed": 170,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9130,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 370,
+          "owed": 120,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8760,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 37,
+      "stacks_before": {
+        "v3bot": 9870,
+        "v1bot": 23500,
+        "template": 9130,
+        "shark": 8760,
+        "aggressor": 0,
+        "mathematician": 8740
+      },
+      "stacks_after": {
+        "v3bot": 9870,
+        "v1bot": 23500,
+        "template": 9130,
+        "shark": 8710,
+        "aggressor": 0,
+        "mathematician": 8790
+      },
+      "actions": [
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "8c",
+            "Ts"
+          ],
+          "board": [],
+          "stack": 9870,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "4c",
+            "6s"
+          ],
+          "board": [],
+          "stack": 23500,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9130,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8710,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 38,
+      "stacks_before": {
+        "v3bot": 9870,
+        "v1bot": 23500,
+        "template": 9130,
+        "shark": 8710,
+        "aggressor": 0,
+        "mathematician": 8790
+      },
+      "stacks_after": {
+        "v3bot": 9770,
+        "v1bot": 23500,
+        "template": 9130,
+        "shark": 8710,
+        "aggressor": 0,
+        "mathematician": 8890
+      },
+      "actions": [
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "2d",
+            "3h"
+          ],
+          "board": [],
+          "stack": 23500,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9130,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8710,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8740,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "5h",
+            "6s"
+          ],
+          "board": [],
+          "stack": 9770,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "flop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "7s",
+            "Ac",
+            "Jd"
+          ],
+          "stack": 8690,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "flop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "5h",
+            "6s"
+          ],
+          "board": [
+            "7s",
+            "Ac",
+            "Jd"
+          ],
+          "stack": 9770,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "mathematician",
+          "street": "turn",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "7s",
+            "Ac",
+            "Jd",
+            "7c"
+          ],
+          "stack": 8690,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "turn",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "5h",
+            "6s"
+          ],
+          "board": [
+            "7s",
+            "Ac",
+            "Jd",
+            "7c"
+          ],
+          "stack": 9770,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "mathematician",
+          "street": "river",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "7s",
+            "Ac",
+            "Jd",
+            "7c",
+            "Th"
+          ],
+          "stack": 8690,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "river",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "5h",
+            "6s"
+          ],
+          "board": [
+            "7s",
+            "Ac",
+            "Jd",
+            "7c",
+            "Th"
+          ],
+          "stack": 9770,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 39,
+      "stacks_before": {
+        "v3bot": 9770,
+        "v1bot": 23500,
+        "template": 9130,
+        "shark": 8710,
+        "aggressor": 0,
+        "mathematician": 8890
+      },
+      "stacks_after": {
+        "v3bot": 9870,
+        "v1bot": 23400,
+        "template": 9130,
+        "shark": 8710,
+        "aggressor": 0,
+        "mathematician": 8890
+      },
+      "actions": [
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9130,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8710,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8890,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": [
+            "Jd",
+            "Ah"
+          ],
+          "board": [],
+          "stack": 9720,
+          "action": {
+            "action": "raise",
+            "amount": 300
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 400,
+          "owed": 200,
+          "can_check": false,
+          "cards": [
+            "2h",
+            "5h"
+          ],
+          "board": [],
+          "stack": 23400,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 40,
+      "stacks_before": {
+        "v3bot": 9870,
+        "v1bot": 23400,
+        "template": 9130,
+        "shark": 8710,
+        "aggressor": 0,
+        "mathematician": 8890
+      },
+      "stacks_after": {
+        "v3bot": 12077,
+        "v1bot": 21413,
+        "template": 8910,
+        "shark": 8710,
+        "aggressor": 0,
+        "mathematician": 8890
+      },
+      "actions": [
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8710,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8890,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "9h",
+            "Qh"
+          ],
+          "board": [],
+          "stack": 9870,
+          "action": {
+            "action": "raise",
+            "amount": 220
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 370,
+          "owed": 170,
+          "can_check": false,
+          "cards": [
+            "9d",
+            "Jc"
+          ],
+          "board": [],
+          "stack": 23350,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 540,
+          "owed": 120,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 9030,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "flop",
+          "pot": 660,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "9d",
+            "Jc"
+          ],
+          "board": [
+            "2d",
+            "2s",
+            "5h"
+          ],
+          "stack": 23180,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 4
+        },
+        {
+          "bot": "template",
+          "street": "flop",
+          "pot": 660,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "2d",
+            "2s",
+            "5h"
+          ],
+          "stack": 8910,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "flop",
+          "pot": 660,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "9h",
+            "Qh"
+          ],
+          "board": [
+            "2d",
+            "2s",
+            "5h"
+          ],
+          "stack": 9650,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 4
+        },
+        {
+          "bot": "v1bot",
+          "street": "turn",
+          "pot": 660,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "9d",
+            "Jc"
+          ],
+          "board": [
+            "2d",
+            "2s",
+            "5h",
+            "9c"
+          ],
+          "stack": 23180,
+          "action": {
+            "action": "raise",
+            "amount": 442
+          },
+          "decision_ms": 4
+        },
+        {
+          "bot": "template",
+          "street": "turn",
+          "pot": 1102,
+          "owed": 442,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "2d",
+            "2s",
+            "5h",
+            "9c"
+          ],
+          "stack": 8910,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "turn",
+          "pot": 1102,
+          "owed": 442,
+          "can_check": false,
+          "cards": [
+            "9h",
+            "Qh"
+          ],
+          "board": [
+            "2d",
+            "2s",
+            "5h",
+            "9c"
+          ],
+          "stack": 9650,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 3
+        },
+        {
+          "bot": "v1bot",
+          "street": "river",
+          "pot": 1544,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "9d",
+            "Jc"
+          ],
+          "board": [
+            "2d",
+            "2s",
+            "5h",
+            "9c",
+            "6c"
+          ],
+          "stack": 22738,
+          "action": {
+            "action": "raise",
+            "amount": 1325
+          },
+          "decision_ms": 1
+        },
+        {
+          "bot": "v3bot",
+          "street": "river",
+          "pot": 2869,
+          "owed": 1325,
+          "can_check": false,
+          "cards": [
+            "9h",
+            "Qh"
+          ],
+          "board": [
+            "2d",
+            "2s",
+            "5h",
+            "9c",
+            "6c"
+          ],
+          "stack": 9208,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 1
+        }
+      ]
+    },
+    {
+      "hand_num": 41,
+      "stacks_before": {
+        "v3bot": 12077,
+        "v1bot": 21413,
+        "template": 8910,
+        "shark": 8710,
+        "aggressor": 0,
+        "mathematician": 8890
+      },
+      "stacks_after": {
+        "v3bot": 12227,
+        "v1bot": 21413,
+        "template": 8860,
+        "shark": 8610,
+        "aggressor": 0,
+        "mathematician": 8890
+      },
+      "actions": [
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8890,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "5s",
+            "Ks"
+          ],
+          "board": [],
+          "stack": 12077,
+          "action": {
+            "action": "raise",
+            "amount": 229
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 379,
+          "owed": 229,
+          "can_check": false,
+          "cards": [
+            "8d",
+            "Ac"
+          ],
+          "board": [],
+          "stack": 21413,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 379,
+          "owed": 179,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8860,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 379,
+          "owed": 129,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8610,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 42,
+      "stacks_before": {
+        "v3bot": 12227,
+        "v1bot": 21413,
+        "template": 8860,
+        "shark": 8610,
+        "aggressor": 0,
+        "mathematician": 8890
+      },
+      "stacks_after": {
+        "v3bot": 12227,
+        "v1bot": 21413,
+        "template": 8860,
+        "shark": 8560,
+        "aggressor": 0,
+        "mathematician": 8940
+      },
+      "actions": [
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "5s",
+            "Kh"
+          ],
+          "board": [],
+          "stack": 12227,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "4d",
+            "As"
+          ],
+          "board": [],
+          "stack": 21413,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8860,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8560,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 43,
+      "stacks_before": {
+        "v3bot": 12227,
+        "v1bot": 21413,
+        "template": 8860,
+        "shark": 8560,
+        "aggressor": 0,
+        "mathematician": 8940
+      },
+      "stacks_after": {
+        "v3bot": 12327,
+        "v1bot": 21413,
+        "template": 8860,
+        "shark": 8560,
+        "aggressor": 0,
+        "mathematician": 8840
+      },
+      "actions": [
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "3h",
+            "4h"
+          ],
+          "board": [],
+          "stack": 21413,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8860,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8560,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8890,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "5h",
+            "6h"
+          ],
+          "board": [],
+          "stack": 12127,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "flop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "3s",
+            "5c",
+            "Kc"
+          ],
+          "stack": 8840,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "flop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "5h",
+            "6h"
+          ],
+          "board": [
+            "3s",
+            "5c",
+            "Kc"
+          ],
+          "stack": 12127,
+          "action": {
+            "action": "raise",
+            "amount": 137
+          },
+          "decision_ms": 3
+        },
+        {
+          "bot": "mathematician",
+          "street": "flop",
+          "pot": 337,
+          "owed": 137,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "3s",
+            "5c",
+            "Kc"
+          ],
+          "stack": 8840,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 44,
+      "stacks_before": {
+        "v3bot": 12327,
+        "v1bot": 21413,
+        "template": 8860,
+        "shark": 8560,
+        "aggressor": 0,
+        "mathematician": 8840
+      },
+      "stacks_after": {
+        "v3bot": 12427,
+        "v1bot": 21313,
+        "template": 8860,
+        "shark": 8560,
+        "aggressor": 0,
+        "mathematician": 8840
+      },
+      "actions": [
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8860,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8560,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8840,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": [
+            "6c",
+            "Kc"
+          ],
+          "board": [],
+          "stack": 12277,
+          "action": {
+            "action": "raise",
+            "amount": 300
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 400,
+          "owed": 200,
+          "can_check": false,
+          "cards": [
+            "5c",
+            "7d"
+          ],
+          "board": [],
+          "stack": 21313,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 45,
+      "stacks_before": {
+        "v3bot": 12427,
+        "v1bot": 21313,
+        "template": 8860,
+        "shark": 8560,
+        "aggressor": 0,
+        "mathematician": 8840
+      },
+      "stacks_after": {
+        "v3bot": 12577,
+        "v1bot": 21263,
+        "template": 8760,
+        "shark": 8560,
+        "aggressor": 0,
+        "mathematician": 8840
+      },
+      "actions": [
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8560,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8840,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "5c",
+            "3c"
+          ],
+          "board": [],
+          "stack": 12427,
+          "action": {
+            "action": "raise",
+            "amount": 220
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 370,
+          "owed": 170,
+          "can_check": false,
+          "cards": [
+            "2d",
+            "6h"
+          ],
+          "board": [],
+          "stack": 21263,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 370,
+          "owed": 120,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8760,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 46,
+      "stacks_before": {
+        "v3bot": 12577,
+        "v1bot": 21263,
+        "template": 8760,
+        "shark": 8560,
+        "aggressor": 0,
+        "mathematician": 8840
+      },
+      "stacks_after": {
+        "v3bot": 12577,
+        "v1bot": 21263,
+        "template": 8710,
+        "shark": 8610,
+        "aggressor": 0,
+        "mathematician": 8840
+      },
+      "actions": [
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8840,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "7h",
+            "2d"
+          ],
+          "board": [],
+          "stack": 12577,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "2h",
+            "6h"
+          ],
+          "board": [],
+          "stack": 21263,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8710,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 47,
+      "stacks_before": {
+        "v3bot": 12577,
+        "v1bot": 21263,
+        "template": 8710,
+        "shark": 8610,
+        "aggressor": 0,
+        "mathematician": 8840
+      },
+      "stacks_after": {
+        "v3bot": 12577,
+        "v1bot": 21263,
+        "template": 8710,
+        "shark": 8560,
+        "aggressor": 0,
+        "mathematician": 8890
+      },
+      "actions": [
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "9s",
+            "7s"
+          ],
+          "board": [],
+          "stack": 12577,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "6s",
+            "7h"
+          ],
+          "board": [],
+          "stack": 21263,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8710,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8560,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 48,
+      "stacks_before": {
+        "v3bot": 12577,
+        "v1bot": 21263,
+        "template": 8710,
+        "shark": 8560,
+        "aggressor": 0,
+        "mathematician": 8890
+      },
+      "stacks_after": {
+        "v3bot": 12677,
+        "v1bot": 21263,
+        "template": 8710,
+        "shark": 8560,
+        "aggressor": 0,
+        "mathematician": 8790
+      },
+      "actions": [
+        {
+          "bot": "v1bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": [
+            "4d",
+            "Kh"
+          ],
+          "board": [],
+          "stack": 21263,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8710,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8560,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8840,
+          "action": {
+            "action": "call"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "4c",
+            "Jc"
+          ],
+          "board": [],
+          "stack": 12477,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "flop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": null,
+          "board": [
+            "Ks",
+            "5h",
+            "Js"
+          ],
+          "stack": 8790,
+          "action": {
+            "action": "check"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "flop",
+          "pot": 200,
+          "owed": 0,
+          "can_check": true,
+          "cards": [
+            "4c",
+            "Jc"
+          ],
+          "board": [
+            "Ks",
+            "5h",
+            "Js"
+          ],
+          "stack": 12477,
+          "action": {
+            "action": "raise",
+            "amount": 126
+          },
+          "decision_ms": 2
+        },
+        {
+          "bot": "mathematician",
+          "street": "flop",
+          "pot": 326,
+          "owed": 126,
+          "can_check": false,
+          "cards": null,
+          "board": [
+            "Ks",
+            "5h",
+            "Js"
+          ],
+          "stack": 8790,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    },
+    {
+      "hand_num": 49,
+      "stacks_before": {
+        "v3bot": 12677,
+        "v1bot": 21263,
+        "template": 8710,
+        "shark": 8560,
+        "aggressor": 0,
+        "mathematician": 8790
+      },
+      "stacks_after": {
+        "v3bot": 12627,
+        "v1bot": 21313,
+        "template": 8710,
+        "shark": 8560,
+        "aggressor": 0,
+        "mathematician": 8790
+      },
+      "actions": [
+        {
+          "bot": "template",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8710,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "shark",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8560,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "mathematician",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 100,
+          "can_check": false,
+          "cards": null,
+          "board": [],
+          "stack": 8790,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        },
+        {
+          "bot": "v3bot",
+          "street": "preflop",
+          "pot": 150,
+          "owed": 50,
+          "can_check": false,
+          "cards": [
+            "4c",
+            "3s"
+          ],
+          "board": [],
+          "stack": 12627,
+          "action": {
+            "action": "fold"
+          },
+          "decision_ms": 0
+        }
+      ]
+    }
+  ]
+}

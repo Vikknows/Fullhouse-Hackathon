@@ -1,0 +1,850 @@
+=== 6-max seed 1 ===
+Starting match local_6db26d93 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.72s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            35039 +    25039
+template                         15551 +     5551
+mathematician                     4840     -5160
+shark                             4570     -5430
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 2 ===
+Starting match local_e7d03a5d with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.63s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            32463 +    22463
+template                         13577 +     3577
+shark                             7020     -2980
+mathematician                     6940     -3060
+v1bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 3 ===
+Starting match local_7576bc5c with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.86s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            43924 +    33924
+shark                             6623     -3377
+mathematician                     5724     -4276
+template                          3729     -6271
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 4 ===
+Starting match local_161110ec with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 2.18s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            46240 +    36240
+v1bot                             8378     -1622
+mathematician                     4704     -5296
+template                           678     -9322
+shark                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 5 ===
+Starting match local_c22d58f0 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.97s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            51153 +    41153
+template                          6285     -3715
+mathematician                     2562     -7438
+v2bot                                0    -10000
+shark                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 6 ===
+Starting match local_79b21d27 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.85s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            39780 +    29780
+template                         10070 +       70
+mathematician                     8100     -1900
+shark                             2050     -7950
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 7 ===
+Starting match local_26320976 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.79s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            42439 +    32439
+template                         14499 +     4499
+mathematician                     3062     -6938
+v2bot                                0    -10000
+shark                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 8 ===
+Starting match local_08c52425 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 2.2s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            46605 +    36605
+template                         11798 +     1798
+mathematician                     1597     -8403
+v2bot                                0    -10000
+shark                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 9 ===
+Starting match local_04e35407 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.86s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            42000 +    32000
+mathematician                     6950     -3050
+template                          6200     -3800
+shark                             4850     -5150
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 10 ===
+Starting match local_9ef2e9a1 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.7s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            44030 +    34030
+mathematician                     7600     -2400
+template                          4220     -5780
+shark                             4150     -5850
+v1bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 11 ===
+Starting match local_a3710c37 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.74s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            38323 +    28323
+template                          8237     -1763
+mathematician                     7000     -3000
+shark                             6440     -3560
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 12 ===
+Starting match local_5f9f63b3 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.77s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            29822 +    19822
+v1bot                            28792 +    18792
+template                          1386     -8614
+shark                                0    -10000
+aggressor                            0    -10000
+mathematician                        0    -10000
+
+Hands played: 400
+=== 6-max seed 13 ===
+Starting match local_ed3a5004 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.84s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            28077 +    18077
+v2bot                            20767 +    10767
+mathematician                     5950     -4050
+template                          3179     -6821
+shark                             2027     -7973
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 14 ===
+Starting match local_d42c4e25 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.85s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            30716 +    20716
+shark                            12200 +     2200
+mathematician                     6340     -3660
+template                          5700     -4300
+v1bot                             5044     -4956
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 15 ===
+Starting match local_0512e852 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.79s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            44620 +    34620
+template                          6154     -3846
+mathematician                     4830     -5170
+shark                             4396     -5604
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 16 ===
+Starting match local_dbabd3d8 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.8s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            43532 +    33532
+mathematician                     7200     -2800
+shark                             5639     -4361
+template                          3629     -6371
+v1bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 17 ===
+Starting match local_480c96cc with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.86s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            25721 +    15721
+v2bot                            22023 +    12023
+mathematician                     5438     -4562
+template                          3479     -6521
+shark                             3339     -6661
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 18 ===
+Starting match local_40b9f232 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.86s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            27019 +    17019
+v2bot                            15006 +     5006
+mathematician                     9400      -600
+shark                             4946     -5054
+template                          3629     -6371
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 19 ===
+Starting match local_07912d83 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 0.89s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+template                         56750 +    46750
+shark                             3250     -6750
+v2bot                                0    -10000
+v1bot                                0    -10000
+aggressor                            0    -10000
+mathematician                        0    -10000
+
+Hands played: 400
+=== 6-max seed 20 ===
+Starting match local_07a267bd with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.8s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            42251 +    32251
+mathematician                     8600     -1400
+shark                             5079     -4921
+template                          4070     -5930
+v1bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 21 ===
+Starting match local_bb2fe717 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.76s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            25462 +    15462
+template                         11450 +     1450
+v1bot                             9438      -562
+mathematician                     6950     -3050
+shark                             6700     -3300
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 22 ===
+Starting match local_b4249170 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.9s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            29926 +    19926
+template                         16104 +     6104
+mathematician                     8260     -1740
+shark                             5710     -4290
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 23 ===
+Starting match local_4aa7ad30 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.86s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            43810 +    33810
+mathematician                     7400     -2600
+shark                             5240     -4760
+template                          3550     -6450
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 24 ===
+Starting match local_f22700f2 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.67s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            39312 +    29312
+mathematician                     8300     -1700
+shark                             7559     -2441
+template                          4829     -5171
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 25 ===
+Starting match local_5c70984b with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.82s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            44851 +    34851
+mathematician                     6150     -3850
+shark                             5299     -4701
+template                          3700     -6300
+v1bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 26 ===
+Starting match local_8557d417 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.93s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            34425 +    24425
+mathematician                     8750     -1250
+v1bot                             8297     -1703
+shark                             5328     -4672
+template                          3200     -6800
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 27 ===
+Starting match local_6eed681e with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.89s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            31949 +    21949
+shark                            12156 +     2156
+mathematician                     7200     -2800
+v1bot                             4695     -5305
+template                          4000     -6000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 28 ===
+Starting match local_83259920 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.83s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            28385 +    18385
+shark                            13929 +     3929
+mathematician                     8400     -1600
+v1bot                             5266     -4734
+template                          4020     -5980
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 29 ===
+Starting match local_239cb45d with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 2.0s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            28597 +    18597
+v2bot                            18253 +     8253
+mathematician                     6900     -3100
+template                          3400     -6600
+shark                             2850     -7150
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 30 ===
+Starting match local_1562d2e6 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 2.22s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            43421 +    33421
+v2bot                            12184 +     2184
+mathematician                     4395     -5605
+shark                                0    -10000
+template                             0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 31 ===
+Starting match local_462161a4 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.76s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            42661 +    32661
+shark                             8439     -1561
+mathematician                     5750     -4250
+template                          3150     -6850
+v1bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 32 ===
+Starting match local_6db083d2 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.7s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            42053 +    32053
+mathematician                     6940     -3060
+shark                             6349     -3651
+template                          4658     -5342
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 33 ===
+Starting match local_5bc72fe5 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.77s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            42994 +    32994
+shark                             8187     -1813
+mathematician                     5669     -4331
+template                          3150     -6850
+v1bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 34 ===
+Starting match local_908ed6c8 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.96s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            39330 +    29330
+shark                            10690 +      690
+mathematician                     8080     -1920
+template                          1900     -8100
+v1bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 35 ===
+Starting match local_32f2c735 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.79s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            59658 +    49658
+template                           342     -9658
+v2bot                                0    -10000
+shark                                0    -10000
+aggressor                            0    -10000
+mathematician                        0    -10000
+
+Hands played: 400
+=== 6-max seed 36 ===
+Starting match local_5ba360e2 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.79s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            29988 +    19988
+shark                            17292 +     7292
+mathematician                     9570      -430
+template                          3150     -6850
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 37 ===
+Starting match local_1fe1ed3b with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.95s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            28407 +    18407
+v2bot                            15233 +     5233
+mathematician                     7690     -2310
+shark                             5570     -4430
+template                          3100     -6900
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 38 ===
+Starting match local_578c14d9 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.98s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            29155 +    19155
+v2bot                            22549 +    12549
+template                          4487     -5513
+mathematician                     3809     -6191
+shark                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 39 ===
+Starting match local_df95224c with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.85s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            33220 +    23220
+shark                            12975 +     2975
+mathematician                     7000     -3000
+template                          6805     -3195
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 40 ===
+Starting match local_9ba7b375 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.81s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            45471 +    35471
+mathematician                     6600     -3400
+shark                             4150     -5850
+template                          3779     -6221
+v1bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 41 ===
+Starting match local_dde31623 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.83s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            45420 +    35420
+mathematician                     6090     -3910
+shark                             5240     -4760
+template                          3250     -6750
+v1bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 42 ===
+Starting match local_2057011a with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 2.14s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            48342 +    38342
+mathematician                     7088     -2912
+template                          4570     -5430
+v1bot                                0    -10000
+shark                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 43 ===
+Starting match local_3a2c79df with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.88s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            33023 +    23023
+shark                             8959     -1041
+v1bot                             7768     -2232
+mathematician                     7150     -2850
+template                          3100     -6900
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 44 ===
+Starting match local_d12f7fe5 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.8s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            32792 +    22792
+shark                            15629 +     5629
+mathematician                     6750     -3250
+template                          4829     -5171
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 45 ===
+Starting match local_0043ebcf with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.72s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            38084 +    28084
+template                         10350 +      350
+mathematician                     7240     -2760
+shark                             4326     -5674
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 46 ===
+Starting match local_c217d657 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.76s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            41430 +    31430
+template                          7600     -2400
+mathematician                     6150     -3850
+shark                             4820     -5180
+v1bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 47 ===
+Starting match local_0df35d76 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.76s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v2bot                            60000 +    50000
+v1bot                                0    -10000
+shark                                0    -10000
+template                             0    -10000
+aggressor                            0    -10000
+mathematician                        0    -10000
+
+Hands played: 344
+=== 6-max seed 48 ===
+Starting match local_d76ffaa2 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.89s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            31482 +    21482
+template                         12900 +     2900
+mathematician                     8740     -1260
+shark                             6878     -3122
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 49 ===
+Starting match local_e8420407 with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.64s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            29552 +    19552
+shark                            18998 +     8998
+mathematician                     6700     -3300
+template                          4750     -5250
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400
+=== 6-max seed 50 ===
+Starting match local_195ae1cc with 6 bots, 400 hands
+
+
+==================================================
+Match complete in 1.71s
+==================================================
+Bot                        Final Stack      Delta
+--------------------------------------------------
+v1bot                            30271 +    20271
+shark                            17679 +     7679
+mathematician                     7100     -2900
+template                          4950     -5050
+v2bot                                0    -10000
+aggressor                            0    -10000
+
+Hands played: 400

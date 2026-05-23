@@ -1,0 +1,130 @@
+
+======================================================================
+v6bot on reference  (50 seeds)
+======================================================================
+    seed 25/50 (eta 56s)
+    seed 50/50 (eta 0s)
+  v6bot              avg= +15936  median= +20110  std= 16460  wins=39/50  busts=11/50
+  template           avg=  +4534  median=  +2632  std= 11426  wins=26/50  busts= 4/50
+  shark              avg=   -769  median=  -4400  std= 10501  wins=14/50  busts=11/50
+  aggressor          avg=  -6400  median= -10000  std= 14249  wins= 3/50  busts=47/50
+  mathematician      avg=  -3357  median=  -3080  std=  3592  wins= 6/50  busts= 4/50
+  stationbot         avg=  -9945  median= -10000  std=   385  wins= 0/50  busts=49/50
+
+======================================================================
+v6bot on version_cannibal  (50 seeds)
+======================================================================
+    seed 25/50 (eta 41s)
+    seed 50/50 (eta 0s)
+  v6bot              avg=  +5213  median=  -5038  std= 19310  wins=22/50  busts=23/50
+  v5bot              avg=  +7127  median=  -5795  std= 21330  wins=23/50  busts=22/50
+  v3bot              avg=  +2771  median= -10000  std= 19767  wins=18/50  busts=31/50
+  v1bot              avg=   +217  median= -10000  std= 17743  wins=14/50  busts=33/50
+  shark              avg=  -5328  median=  -9123  std=  6898  wins= 5/50  busts=23/50
+  aggressor          avg= -10000  median= -10000  std=     0  wins= 0/50  busts=50/50
+
+======================================================================
+v6bot on field_like  (50 seeds)
+======================================================================
+    seed 25/50 (eta 52s)
+    seed 50/50 (eta 0s)
+  v6bot              avg= +18430  median= +24638  std= 16609  wins=41/50  busts= 8/50
+  shark              avg=   +334  median=  -2436  std=  9633  wins=18/50  busts=12/50
+  template           avg=    +42  median=  -5076  std= 10838  wins=17/50  busts= 7/50
+  aggressor          avg=  -7372  median= -10000  std= 11819  wins= 3/50  busts=47/50
+  mathematician      avg=  -3187  median=  -2632  std=  3410  wins= 9/50  busts= 4/50
+  stationbot         avg=  -8247  median= -10000  std=  8642  wins= 2/50  busts=48/50
+
+======================================================================
+v6bot on adversarial  (50 seeds)
+======================================================================
+    seed 25/50 (eta 50s)
+    seed 50/50 (eta 0s)
+  v6bot              avg= +14303  median= +12644  std= 18309  wins=37/50  busts=10/50
+  nitbot             avg=  -3882  median=  -4558  std=  7439  wins= 8/50  busts=17/50
+  stationbot         avg= -10000  median= -10000  std=     0  wins= 0/50  busts=50/50
+  overbetbot         avg=    +90  median= -10000  std= 19595  wins=11/50  busts=37/50
+  threebetbot        avg=  +3505  median=  -7152  std= 15823  wins=23/50  busts=23/50
+  smallbetbot        avg=  -4015  median=  -4672  std=  5792  wins=13/50  busts=14/50
+
+======================================================================
+v6bot on hybrid_strong  (50 seeds)
+======================================================================
+    seed 25/50 (eta 48s)
+    seed 50/50 (eta 0s)
+  v6bot              avg=  +4769  median= -10000  std= 20162  wins=21/50  busts=28/50
+  v5bot              avg= +17419  median= +14976  std= 22815  wins=34/50  busts=15/50
+  threebetbot        avg=   -774  median=  -5642  std= 11215  wins=19/50  busts=18/50
+  overbetbot         avg=  -4758  median= -10000  std= 12888  wins= 8/50  busts=41/50
+  shark              avg=  -6656  median=  -8926  std=  4717  wins= 7/50  busts=22/50
+  stationbot         avg= -10000  median= -10000  std=     0  wins= 0/50  busts=50/50
+
+======================================================================
+v8bot on reference  (50 seeds)
+======================================================================
+    seed 25/50 (eta 53s)
+    seed 50/50 (eta 0s)
+  v8bot              avg= +17789  median= +20267  std= 14732  wins=42/50  busts= 8/50
+  template           avg=  +2298  median=  -3180  std= 12620  wins=20/50  busts= 6/50
+  shark              avg=   -313  median=  -3720  std= 10198  wins=15/50  busts= 9/50
+  aggressor          avg=  -7600  median= -10000  std= 11758  wins= 2/50  busts=48/50
+  mathematician      avg=  -2948  median=  -2150  std=  3114  wins= 5/50  busts= 4/50
+  stationbot         avg=  -9225  median= -10000  std=  5425  wins= 1/50  busts=49/50
+
+======================================================================
+v8bot on version_cannibal  (50 seeds)
+======================================================================
+    seed 25/50 (eta 41s)
+    seed 50/50 (eta 0s)
+  v8bot              avg=  +1758  median= -10000  std= 18241  wins=19/50  busts=31/50
+  v5bot              avg=  +7382  median=  -6822  std= 22255  wins=22/50  busts=24/50
+  v3bot              avg=  +7127  median= -10000  std= 22616  wins=21/50  busts=26/50
+  v1bot              avg=   -602  median= -10000  std= 18972  wins=12/50  busts=37/50
+  shark              avg=  -7608  median= -10000  std=  4589  wins= 2/50  busts=27/50
+  aggressor          avg=  -8057  median= -10000  std=  9789  wins= 2/50  busts=48/50
+
+======================================================================
+v8bot on field_like  (50 seeds)
+======================================================================
+    seed 25/50 (eta 54s)
+    seed 50/50 (eta 0s)
+  v8bot              avg= +17259  median= +18432  std= 15356  wins=42/50  busts= 7/50
+  shark              avg=  +3160  median=  -1940  std= 12330  wins=21/50  busts= 8/50
+  template           avg=  +1095  median=  -3473  std= 11378  wins=20/50  busts= 6/50
+  aggressor          avg=  -8800  median= -10000  std=  8400  wins= 1/50  busts=49/50
+  mathematician      avg=  -2714  median=  -2000  std=  3606  wins= 8/50  busts= 6/50
+  stationbot         avg= -10000  median= -10000  std=     0  wins= 0/50  busts=50/50
+
+======================================================================
+v8bot on adversarial  (50 seeds)
+======================================================================
+    seed 25/50 (eta 49s)
+    seed 50/50 (eta 0s)
+  v8bot              avg= +16090  median= +15090  std= 17903  wins=39/50  busts=10/50
+  nitbot             avg=  -4129  median=  -5202  std=  6128  wins=12/50  busts=16/50
+  stationbot         avg= -10000  median= -10000  std=     0  wins= 0/50  busts=50/50
+  overbetbot         avg=  -1824  median= -10000  std= 17735  wins= 9/50  busts=40/50
+  threebetbot        avg=  +3476  median=  +1220  std= 15040  wins=26/50  busts=20/50
+  smallbetbot        avg=  -3613  median=  -3870  std=  6509  wins=13/50  busts=14/50
+
+======================================================================
+v8bot on hybrid_strong  (50 seeds)
+======================================================================
+    seed 25/50 (eta 41s)
+    seed 50/50 (eta 0s)
+  v8bot              avg=  +6240  median=  -3184  std= 19497  wins=25/50  busts=24/50
+  v5bot              avg= +17110  median= +20802  std= 20244  wins=36/50  busts=12/50
+  threebetbot        avg=   -560  median=  -2227  std= 10074  wins=22/50  busts=16/50
+  overbetbot         avg=  -6796  median= -10000  std= 10985  wins= 4/50  busts=44/50
+  shark              avg=  -5994  median=  -7208  std=  4463  wins= 4/50  busts=12/50
+  stationbot         avg= -10000  median= -10000  std=     0  wins= 0/50  busts=50/50
+
+======================================================================
+HEAD-TO-HEAD: v6 vs v8 by table (same seeds, candidate's own line only)
+======================================================================
+table                  v6 avg     v6 med    v6 bust  |     v8 avg     v8 med    v8 bust  |   diff_avg
+reference              +15936     +20110    11/ 50  |     +17789     +20267     8/ 50  |      +1853
+version_cannibal        +5213      -5038    23/ 50  |      +1758     -10000    31/ 50  |      -3454
+field_like             +18430     +24638     8/ 50  |     +17259     +18432     7/ 50  |      -1171
+adversarial            +14303     +12644    10/ 50  |     +16090     +15090    10/ 50  |      +1786
+hybrid_strong           +4769     -10000    28/ 50  |      +6240      -3184    24/ 50  |      +1471

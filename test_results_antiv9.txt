@@ -1,0 +1,68 @@
+==============================================================================
+A) HU 50 seeds — v9 vs each red-team bot
+==============================================================================
+  vs smartthreebetbot               v9 avg=  +8014  med= +10000  wins=48/50  busts= 1/50  (30s)
+  vs credibleriverpressurebot       v9 avg=  +9782  med= +10000  wins=50/50  busts= 0/50  (25s)
+  vs earlycheckraisevaluebot        v9 avg=  +9218  med= +10000  wins=49/50  busts= 1/50  (24s)
+  vs solverishtagbot                v9 avg=  +8226  med= +10000  wins=47/50  busts= 2/50  (35s)
+  vs trapstationbot                 v9 avg=  +9935  med= +10000  wins=50/50  busts= 0/50  (25s)
+  vs shortstackjambot               v9 avg=  +9734  med= +10000  wins=50/50  busts= 0/50  (24s)
+  vs mirrorv9lite                   v9 avg=  +8083  med= +10000  wins=47/50  busts= 2/50  (33s)
+
+==============================================================================
+B) Anti-v9 6-max — 100 seeds
+v9 + smartthreebet + credibleriver + earlycheckraise + solverishtag + trapstation
+==============================================================================
+    25/100 (eta 122s)
+    50/100 (eta 80s)
+    75/100 (eta 40s)
+    100/100 (eta 0s)
+
+  results:
+  v9bot                          avg=  +2094  med=  +1165  std= 10583  wins= 54/100  busts= 23/100
+  smartthreebetbot               avg=   -388  med=   -572  std=  7490  wins= 44/100  busts= 18/100
+  credibleriverpressurebot       avg=  -1191  med=  -1392  std=  7043  wins= 46/100  busts= 22/100
+  earlycheckraisevaluebot        avg=  -1348  med=  -2108  std=  7974  wins= 33/100  busts= 23/100
+  solverishtagbot                avg=  +2617  med=  +2803  std=  5854  wins= 71/100  busts=  6/100
+  trapstationbot                 avg=  -1785  med=  -3838  std=  8307  wins= 36/100  busts= 22/100
+
+==============================================================================
+C) Mixed strong 6-max — 100 seeds
+v9 + solverishtag + smartthreebet + overbet + shark + station
+==============================================================================
+    25/100 (eta 148s)
+    50/100 (eta 88s)
+    75/100 (eta 43s)
+    100/100 (eta 0s)
+
+  results:
+  v9bot                          avg= +12070  med= +14169  std= 16874  wins= 71/100  busts= 27/100
+  solverishtagbot                avg=  +4314  med=  +3027  std= 11214  wins= 61/100  busts= 17/100
+  smartthreebetbot               avg=  +2275  med=  +1138  std=  9737  wins= 57/100  busts= 15/100
+  overbetbot                     avg=  -2374  med= -10000  std= 16502  wins= 19/100  busts= 79/100
+  shark                          avg=  -6284  med=  -7036  std=  3944  wins=  8/100  busts= 28/100
+  stationbot                     avg= -10000  med= -10000  std=     0  wins=  0/100  busts=100/100
+
+==============================================================================
+D) Field_like 200 seeds — v9 high-precision baseline
+v9 + shark + template + aggressor + mathematician + stationbot
+==============================================================================
+    50/200 (eta 307s)
+    100/200 (eta 203s)
+    150/200 (eta 103s)
+    200/200 (eta 0s)
+
+  results:
+  v9bot                          avg= +18767  med= +21726  std= 17812  wins=159/200  busts= 40/200
+  shark                          avg=  +1432  med=  -2445  std= 12399  wins= 65/200  busts= 44/200
+  template                       avg=   -544  med=  -4950  std= 11082  wins= 64/200  busts= 41/200
+  aggressor                      avg=  -6051  med= -10000  std= 14795  wins= 13/200  busts=186/200
+  mathematician                  avg=  -3883  med=  -3225  std=  3361  wins= 15/200  busts= 24/200
+  stationbot                     avg=  -9720  med= -10000  std=  3946  wins=  1/200  busts=199/200
+
+==============================================================================
+HEADLINE — v9 across all anti-v9 scenarios
+==============================================================================
+Field_like baseline (200s): v9 avg= +18767  busts=40/200
+Anti-v9 6-max (100s):       v9 avg=  +2094  busts=23/100
+Mixed strong (100s):        v9 avg= +12070  busts=27/100
