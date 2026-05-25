@@ -1,0 +1,30 @@
+======================================================================
+TIME_BUDGET / max_iters experiment
+======================================================================
+
+--- HU: each variant vs base v12 ---
+
+v12 vs v12_t185 HU 400h (100 seeds):
+  v12_t185: avg=   -200 med= -10000 wins=49/100 busts=51/100 errors=0 elapsed=59s
+
+v12 vs v12_t190 HU 400h (100 seeds):
+  v12_t190: avg=   -200 med= -10000 wins=49/100 busts=51/100 errors=0 elapsed=63s
+
+v12 vs v12_t195 HU 400h (100 seeds):
+  v12_t195: avg=   -200 med= -10000 wins=49/100 busts=51/100 errors=0 elapsed=59s
+
+v12 vs v12_highiter HU 400h (100 seeds):
+  v12_highiter: avg=   -600 med= -10000 wins=47/100 busts=53/100 errors=0 elapsed=76s
+
+--- field_like 100 seeds (does more time = better chip EV?) ---
+
+Baseline v12bot:
+
+v12bot field_like (100 seeds):
+  v12bot: avg= +17634 med= +22542 wins=80/100 busts=18/100 errors=0 elapsed=610s
+
+v12_t190 field_like (100 seeds):
+  v12_t190: avg= +18636 med= +23154 wins=82/100 busts=17/100 errors=0 elapsed=199s
+
+v12_highiter field_like (100 seeds):
+  v12_highiter: avg= +19191 med= +22663 wins=84/100 busts=15/100 errors=0 elapsed=260s

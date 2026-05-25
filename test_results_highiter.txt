@@ -1,0 +1,42 @@
+
+v12bot on field_like 300s:
+    100/300
+    200/300
+    300/300
+  avg=+18086 med=+22578 wins=238/300 busts=59/300
+
+v12bot on hybrid_strong 300s:
+    100/300
+    200/300
+    300/300
+  avg=+10222 med=+5648 wins=169/300 busts=116/300
+
+v12bot on random_eco 300s:
+    100/300
+    200/300
+    300/300
+  avg=+9285 med=+8643 wins=226/300 busts=48/300
+
+v12_highiter on field_like 300s:
+    100/300
+    200/300
+    300/300
+  avg=+17294 med=+20968 wins=234/300 busts=64/300
+
+v12_highiter on hybrid_strong 300s:
+    100/300
+    200/300
+    300/300
+  avg=+9102 med=+2370 wins=156/300 busts=124/300
+
+v12_highiter on random_eco 300s:
+    100/300
+    200/300
+    300/300
+  avg=+8566 med=+8250 wins=219/300 busts=53/300
+
+======================================================================
+table               v12 avg  v12 busts  |   highiter avg  highiter busts  |      diff    2*SE
+field_like           +18086    59/300   |         +17294    64/300       |      -792    2843 
+hybrid_strong        +10222   116/300   |          +9102   124/300       |     -1120    3344 
+random_eco            +9285    48/300   |          +8566    53/300       |      -719    2164 
